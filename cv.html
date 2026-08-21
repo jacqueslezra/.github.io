@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curriculum Vitae — Jacques Lezra</title>
+<meta name="description" content="Full curriculum vitae of Jacques Lezra, Distinguished Professor of Hispanic Studies and English at the University of California, Riverside.">
+<link rel="canonical" href="https://jacqueslezra.github.io/cv.html">
+<style>
+  :root {
+    --ink: #262220;
+    --paper: #faf8f4;
+    --accent: #7a2e2e;
+    --muted: #6b6259;
+    --rule: #d8d2c8;
+    --card: #ffffff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 16.5px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header {
+    border-bottom: 3px double var(--rule);
+    padding: 3rem 1.5rem 1.6rem;
+    text-align: center;
+  }
+  header h1 { font-size: 2.5rem; font-weight: normal; letter-spacing: 0.04em; }
+  header .subtitle {
+    margin-top: 0.5rem; color: var(--muted); font-style: italic; font-size: 1.05rem;
+  }
+  header .affil { margin-top: 0.9rem; font-size: 0.95rem; line-height: 1.5; }
+  header .contact {
+    margin-top: 0.9rem; font-size: 0.88rem; color: var(--muted);
+  }
+  header .contact a { white-space: nowrap; }
+
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    text-align: center; padding: 0.7rem 1rem;
+  }
+  nav a {
+    display: inline-block; margin: 0 0.9rem;
+    font-variant: small-caps; letter-spacing: 0.08em; font-size: 0.98rem; color: var(--ink);
+  }
+  nav a:hover { color: var(--accent); text-decoration: none; }
+
+  main { max-width: 52rem; margin: 0 auto; padding: 2.2rem 1.5rem 4rem; }
+
+  /* Table of contents */
+  .toc {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--accent);
+    padding: 1.1rem 1.3rem;
+    margin-bottom: 3rem;
+  }
+  .toc h2 {
+    font-size: 1.05rem; font-weight: normal; font-variant: small-caps;
+    letter-spacing: 0.08em; border: 0; margin: 0 0 0.7rem; padding: 0;
+  }
+  .toc ol {
+    list-style: none;
+    columns: 2; column-gap: 2rem;
+    font-size: 0.92rem;
+  }
+  .toc li { margin-bottom: 0.3rem; break-inside: avoid; }
+  .toc .n { color: var(--muted); font-size: 0.8rem; margin-right: 0.4rem; }
+  @media (max-width: 640px) { .toc ol { columns: 1; } }
+
+  section { margin-bottom: 3rem; }
+  h2 {
+    font-size: 1.45rem; font-weight: normal; font-variant: small-caps;
+    letter-spacing: 0.06em;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 0.35rem; margin-bottom: 1.1rem;
+    scroll-margin-top: 3.4rem;
+  }
+  h2 .n { color: var(--accent); font-size: 0.78rem; letter-spacing: 0.1em; margin-right: 0.6rem; vertical-align: 0.18em; }
+  h3 {
+    font-size: 1.02rem; font-weight: 600; margin: 1.5rem 0 0.6rem; color: var(--accent);
+    font-variant: small-caps; letter-spacing: 0.05em;
+  }
+
+  .ent {
+    display: grid; grid-template-columns: 8.2rem 1fr; gap: 0 1.1rem;
+    margin-bottom: 0.55rem; font-size: 0.97rem;
+  }
+  .ent .when {
+    font-variant: small-caps; letter-spacing: 0.05em; color: var(--accent);
+    font-size: 0.9rem;
+  }
+  @media (max-width: 620px) {
+    .ent { grid-template-columns: 1fr; gap: 0; margin-bottom: 0.9rem; }
+    .ent .when { font-size: 0.84rem; }
+  }
+
+  .hang {
+    padding-left: 2.2em; text-indent: -2.2em;
+    margin-bottom: 0.55rem; font-size: 0.97rem;
+  }
+  .hang.bul { padding-left: 1.2em; text-indent: -1.2em; }
+  .hang.bul::before { content: "· "; color: var(--muted); }
+  .note {
+    margin-left: 2.2em; padding-left: 1em; text-indent: -1em;
+    margin-top: -0.15rem; margin-bottom: 0.5rem;
+    font-size: 0.88rem; color: var(--muted);
+  }
+  .note a, .hang a, .ent a { word-break: break-word; }
+
+  .backlink { text-align: center; margin-top: 2.5rem; font-variant: small-caps; letter-spacing: 0.08em; }
+
+  footer {
+    border-top: 3px double var(--rule);
+    text-align: center; padding: 1.6rem 1rem 2.4rem;
+    color: var(--muted); font-size: 0.88rem;
+  }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.9rem; }
+    nav a { margin: 0 0.5rem; }
+  }
+
+  @media print {
+    @page { margin: 0.7in 0.75in; }
+    body { background: #fff; font-size: 9.6pt; line-height: 1.42; }
+    nav, .backlink, footer, .toc { display: none; }
+    header { padding: 0 0 0.5rem; border-bottom: 1.5pt double #262220; }
+    header h1 { font-size: 24pt; }
+    main { max-width: none; padding: 0; }
+    section { margin-bottom: 1.1rem; break-inside: auto; }
+    h2 { font-size: 12pt; margin: 0.9rem 0 0.5rem; break-after: avoid; }
+    h3 { font-size: 10pt; break-after: avoid; }
+    .ent, .hang, .note { break-inside: avoid; margin-bottom: 0.28rem; }
+    .ent { grid-template-columns: 7rem 1fr; }
+    .note { font-size: 8.6pt; }
+    a { color: #262220; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Jacques Lezra</h1>
+  <div class="subtitle">Curriculum Vitae · August 2026</div>
+  <div class="affil">
+    Distinguished Professor, Departments of Hispanic Studies and English<br>
+    University of California, Riverside · 2401 HMNSS Building · Riverside, CA 92521
+  </div>
+  <div class="contact">
+    (951) 827-3746 ·
+    <a href="mailto:jacques.lezra@ucr.edu">jacques.lezra@ucr.edu</a> ·
+    <a href="mailto:jacques.lezra@gmail.com">jacques.lezra@gmail.com</a> ·
+    <a href="https://ucriverside.academia.edu/JacquesLezra">Academia.edu</a> ·
+    <a href="https://orcid.org/0000-0001-8017-784X">ORCID</a>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">&larr; Home</a>
+  <a href="#contents">Contents</a>
+  <a href="cv.pdf">Download PDF</a>
+</nav>
+
+<main>
+<div class="toc" id="contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><span class="n">01</span><a href="#academic-employment">Academic Employment</a></li>
+    <li><span class="n">02</span><a href="#education-and-degrees">Education and Degrees</a></li>
+    <li><span class="n">03</span><a href="#awards-honors-grants">Awards, Honors, Grants</a></li>
+    <li><span class="n">04</span><a href="#bibliography-monographs">Bibliography — Monographs</a></li>
+    <li><span class="n">05</span><a href="#bibliography-edited-volumes">Bibliography — Edited Volumes</a></li>
+    <li><span class="n">06</span><a href="#articles-chapters-review-essays-conference-proceedings">Articles, Chapters, Review Essays, Conference Proceedings</a></li>
+    <li><span class="n">07</span><a href="#translations">Translations</a></li>
+    <li><span class="n">08</span><a href="#work-forthcoming-under-contract-or-in-progress">Work Forthcoming, Under Contract, or In Progress</a></li>
+    <li><span class="n">09</span><a href="#dissertation">Dissertation</a></li>
+    <li><span class="n">10</span><a href="#invited-guest-lectures-plenary-talks-and-conference-papers-since-2018">Invited Guest Lectures, Plenary Talks and Conference Papers (since 2018)</a></li>
+    <li><span class="n">11</span><a href="#other-publications-and-other-media">Other Publications and Other Media</a></li>
+    <li><span class="n">12</span><a href="#roundtables-and-public-discussions">Roundtables and Public Discussions</a></li>
+    <li><span class="n">13</span><a href="#professional-service-editorial">Professional Service — Editorial</a></li>
+    <li><span class="n">14</span><a href="#other-professional-service">Other Professional Service</a></li>
+    <li><span class="n">15</span><a href="#university-service-uc-riverside">University Service — UC Riverside</a></li>
+    <li><span class="n">16</span><a href="#university-service-nyu">University Service — NYU</a></li>
+    <li><span class="n">17</span><a href="#university-service-uwmadison">University Service — UW–Madison</a></li>
+    <li><span class="n">18</span><a href="#research-groups-and-grants">Research Groups and Grants</a></li>
+    <li><span class="n">19</span><a href="#teaching-interests">Teaching Interests</a></li>
+    <li><span class="n">20</span><a href="#languages">Languages</a></li>
+    <li><span class="n">21</span><a href="#dissertations-directed-and-supervised">Dissertations Directed and Supervised</a></li>
+  </ol>
+</div>
+
+<section id="academic-employment">
+  <h2><span class="n">01</span>Academic Employment</h2>
+  <div class="ent"><div class="when">8/2020–</div><div class="what">Distinguished Professor of Hispanic Studies and English, University of California—Riverside</div></div>
+  <div class="ent"><div class="when">3/2025–6/2025</div><div class="what">Visiting Professor, Université Paris-8, Department of Philosophy</div></div>
+  <div class="ent"><div class="when">1–12/2022</div><div class="what">International Chair in Contemporary Philosophy, Université Paris-8 (Vincennes/St. Denis)</div></div>
+  <div class="ent"><div class="when">9–10/2021</div><div class="what">Visiting Professor, Université Paris-8, Master de traduction and Master d’études transnationales et transculturelles</div></div>
+  <div class="ent"><div class="when">6/2017–2021</div><div class="what">Chair, Department of Hispanic Studies, University of California—Riverside</div></div>
+  <div class="ent"><div class="when">6/2016–8/2020</div><div class="what">Professor of Hispanic Studies, University of California—Riverside</div></div>
+  <div class="ent"><div class="when">11/2018</div><div class="what">Visiting Professor, Department of Philosophy, Universidad Metropolitana de Ciencias de la Educación, Santiago (Chile). Graduate seminar on “De la institución defectiva”</div></div>
+  <div class="ent"><div class="when">8/2018</div><div class="what">Visiting Professor, Instituto de Filosofía, Pontificia Universidad Católica de Valparaíso (Chile). Graduate seminars on “¿Qué significa ‘fundar’?” and (with Valeria Campos Salvaterra) “Cuestiones fundamentales de la ética: Fundamentos de ética recursiva en Descartes”</div></div>
+  <div class="ent"><div class="when">1/2008–8/2017</div><div class="what">Professor of Spanish, English, German and Comparative Literature, New York University</div></div>
+  <div class="ent"><div class="when">9/2008–2014</div><div class="what">Chair, Department of Comparative Literature, New York University</div></div>
+  <div class="ent"><div class="when">9/2008–2017</div><div class="what">Co-director, Program in Poetics and Theory and NYU International Center for Critical Theory (Beijing-Tokyo-New York)</div></div>
+  <div class="ent"><div class="when">1991–</div><div class="what">Literature Faculty, Bread Loaf School of English Summer Program, Middlebury, Vermont; Santa Fe, New Mexico; Juneau, Alaska; Monterey, CA.</div></div>
+  <div class="ent"><div class="when">2011–12</div><div class="what">Director of Academic Planning, NYU-Madrid</div></div>
+  <div class="ent"><div class="when">1/2010–3/2010</div><div class="what">Visiting Professor, Department of Comparative Literature, University of California--Irvine</div></div>
+  <div class="ent"><div class="when">9/2007–1/2008</div><div class="what">Visiting Professor of Spanish and Comparative Literature, New York University</div></div>
+  <div class="ent"><div class="when">6/2001–12/2007</div><div class="what">Professor of English and Spanish Literature, University of Wisconsin at Madison</div></div>
+  <div class="ent"><div class="when">6/2003–7/2007</div><div class="what">Director of Graduate Studies in English, University of Wisconsin at Madison</div></div>
+  <div class="ent"><div class="when">8/2002–7/2003</div><div class="what">Resident Director, Wisconsin-Indiana-Purdue Study Abroad Program, Universidad Complutense de Madrid</div></div>
+  <div class="ent"><div class="when">9/99–1/2000</div><div class="what">Visiting Associate Professor of Comparative Literature, Harvard University</div></div>
+  <div class="ent"><div class="when">5/96–5/2001</div><div class="what">Associate Professor of English and Spanish, University of Wisconsin at Madison</div></div>
+  <div class="ent"><div class="when">8/93–5/96</div><div class="what">Assistant Professor of English, University of Wisconsin at Madison</div></div>
+  <div class="ent"><div class="when">1991 Summer</div><div class="what">Visiting faculty, NEH Summer Program on "Boccaccio and Medieval / Renaissance Narrative" at Yale University</div></div>
+  <div class="ent"><div class="when">1991–2</div><div class="what">Director of Undergraduate Studies, The Literature and Comparative Literature Majors, Yale University</div></div>
+  <div class="ent"><div class="when">1/89–6/1993</div><div class="what">Assistant Professor of Spanish and Comparative Literature, Yale University</div></div>
+</section>
+
+<section id="education-and-degrees">
+  <h2><span class="n">02</span>Education and Degrees</h2>
+  <div class="ent"><div class="when">5/90</div><div class="what">Ph.D. Comparative Literature, Yale University</div></div>
+  <div class="ent"><div class="when">5/87</div><div class="what">M.Phil. Comparative Literature, Yale University</div></div>
+  <div class="ent"><div class="when">––</div><div class="what">École Normale Supérieure and Sorbonne, Paris (in residence Jan.-Sept. 1987)</div></div>
+  <div class="ent"><div class="when">1985</div><div class="what">Scuola di Lingua e Cultura per Stranieri, Siena (Jul.-Aug. 1985)</div></div>
+  <div class="ent"><div class="when">1984</div><div class="what">B.A. <i>summa cum laude</i> in Comparative Literature, Yale University</div></div>
+  <div class="ent"><div class="when">1979–81</div><div class="what">Deep Springs College</div></div>
+</section>
+
+<section id="awards-honors-grants">
+  <h2><span class="n">03</span>Awards, Honors, Grants</h2>
+  <div class="ent"><div class="when">5/2025–</div><div class="what">Chercheur International Associé, Laboratoire d’Études et de Recherches sur les Logiques Contemporaines de la Philosophie (LLCP – Ea 4008), Université Paris-8, Department of Philosophy</div></div>
+  <div class="ent"><div class="when">2025</div><div class="what">Visiting Professor, Department of Philosophy, Université de Paris-8 (St. Denis-Vincennes)</div></div>
+  <div class="ent"><div class="when">2023–24</div><div class="what">Visiting Research Fellow, Merton College (Oxford) (Hilary term)</div></div>
+  <div class="ent"><div class="when">2024–2029</div><div class="what">Member, International Advisory Committee<br/>European Research Council Starting Grant: The Spontaneity of Freedom ($1,604,786)</div></div>
+  <div class="ent"><div class="when">2022</div><div class="what">Chaire Internationale de Philosophie Contemporaine, Université de Paris-8 (St. Denis-Vincennes)</div></div>
+  <div class="ent"><div class="when">2021–2022</div><div class="what">Supervisor/co-PA (with Idoia Quintana), Marie Curie Postdoctoral Fellowship, ‘A forgiveness-based approach: An analysis of forgiveness and its uses in the Basque conflict,’ MSCA IF Global program</div></div>
+  <div class="ent"><div class="when">2014–15</div><div class="what">Remarque Fellow, École Normale Supérieure, Paris</div></div>
+  <div class="ent"><div class="when">2010</div><div class="what">Andrew W. Mellon Foundation Grant for “The Problem of Translation,” a Dissertation Seminar in the Humanities for AYs 2011-2012. (With Emily Apter)</div></div>
+  <div class="ent"><div class="when">2010</div><div class="what">Robert Frost Chair in Literature, Bread Loaf School of English, Middlebury, VT</div></div>
+  <div class="ent"><div class="when">2009</div><div class="what">Chercheur associé, Centre nationale de la recherche scientifique (CNRS), Paris (Summer 2009)</div></div>
+  <div class="ent"><div class="when">2006</div><div class="what">Research and Publication Grant, Program for Cultural Cooperation Between Spain's Ministry of Culture &amp; United States Universities, for <i>Sebastián de Covarrubias: Biografía documental y crítica</i> (below)</div></div>
+  <div class="ent"><div class="when">2004</div><div class="what">University of Wisconsin Center for European Studies Faculty Travel Award</div></div>
+  <div class="ent"><div class="when"></div><div class="what">University of Wisconsin Graduate Research Committee Research Award (for <i>Sebastián de Covarrubias: Biografía documental y crítica</i>)</div></div>
+  <div class="ent"><div class="when">2002</div><div class="what">Laurence Urdang-Dictionary Society of North America Award for <i>Tesoro de la lengua castellana, o española</i></div></div>
+  <div class="ent"><div class="when">2001</div><div class="what">Department of English UW-Madison Distinguished Graduate Teaching Prize</div></div>
+  <div class="ent"><div class="when">1999–2000</div><div class="what">NEH University Faculty/High-School Collaborative Exchange Grant, with Cassandra Gniady (Bread Loaf School of English)</div></div>
+  <div class="ent"><div class="when">1999</div><div class="what">Spanish Ministry of Culture Publication Grant for <i>Sebastián de Covarrubias: Suplemento al ‘Tesoro de la lengua castellana, o española’</i></div></div>
+  <div class="ent"><div class="when">1999–2001</div><div class="what">Vilas Research Associate, University of Wisconsin</div></div>
+  <div class="ent"><div class="when">1998</div><div class="what">Frank and Eleanor Griffiths Chair in Literature, Bread Loaf School of English, Middlebury, VT</div></div>
+  <div class="ent"><div class="when">1997</div><div class="what">University of Wisconsin Faculty Development Grant (on leave Spring 1998)</div></div>
+  <div class="ent"><div class="when">1997 Summer</div><div class="what">University of Wisconsin Graduate School Summer Research Grant</div></div>
+  <div class="ent"><div class="when">1994–1995</div><div class="what">University of Wisconsin--Hilldale Student-Faculty Research Grants</div></div>
+  <div class="ent"><div class="when">1993</div><div class="what">PEN Club of Puerto Rico, First Prize in Literary Criticism for <i>Visión y ceguera: Ensayos sobre la retórica de la crítica contemporánea</i> (Puerto Rico: Editorial Universitaria de Puerto Rico, 1991.</div></div>
+</section>
+
+<section id="bibliography-monographs">
+  <h2><span class="n">04</span>Bibliography — Monographs</h2>
+  <div class="hang"><i>Disciplina moriendi: Derrida, la mediación 'Hispana'.</i> Santiago, Chile: Editorial Grapho, 2024.</div>
+  <div class="hang"><i>Defective Institutions: A Protocol for the Republic.</i> New York: Fordham University Press, 2024. <a href="https://doi.org/10.5422/fordham/9781531506902.001.0001">doi.org/10.5422/fordham/9781531506902.001.0001</a></div>
+  <div class="note">— Review essay: Thomas Cryer (University College London). “Jacques Lezra, <i>Defective Institutions: A Protocol for the Republic</i>.” H-History-and-Theory, H-Net Reviews, November 2024.</div>
+  <div class="hang"><i>República salvaje: De la naturaleza de las cosas.</i> Santiago, Chile: Ediciones Macul, 2020.</div>
+  <div class="note">— Review essay: Gonzalo Díaz-Letelier, “Singularidad, forma y gobierno. Lucrecio y los términos de un republicanismo material y salvaje.” <i>OXÍMORA: Revista Internacional De Ética y Política</i> 17 (2020), 139–145.</div>
+  <div class="hang"><i>On the Nature of Marx’s Things: Translation as Necrophilology.</i> New York: Fordham University Press, 2018. <a href="https://www.fordhampress.com/9780823279449/on-the-nature-of-marxs-things/">fordhampress.com</a></div>
+  <div class="note">— Review in <i>Marx and Philosophy Review of Books,</i> April 2019. At <a href="https://marxandphilosophy.org.uk/reviews/16858_on-the-nature-of-marxs-things-translation-as-necrophilology-by-jacques-lezra-reviewed-by-terrell-carver/">marxandphilosophy.org.uk/reviews/16858_on-the-natu…</a></div>
+  <div class="note">— <i>Syndicate</i> “Forum” on <i>On the Nature of Marx’s Things</i>, with extended comments by Jason Read, Peter Gratton, and Tracy McNulty, and responses by Jacques Lezra, at <a href="https://syndicate.network/symposia/literature/on-the-nature-of-marxs-things/">syndicate.network/symposia/literature/on-the-natur…</a></div>
+  <div class="note">— <i>De la Naturaleza de las Cosas de Marx: Traducción como necrofilología.</i> A translation into Spanish, by Valeria Campos Salvaterra et al., of <i>On the Nature of Marx’s Things.</i> With a new Prologue by Pablo Oyarzún. Santiago, Chile: Metales Pesados, 2022.</div>
+  <div class="note">— Named one of the best books of 2023 in the field of “Traducción e interpretación,” <i>La Vanguardia</i> (Spain), June 24, 2023. <a href="https://www.lavanguardia.com/libros/genero/traduccion-e-interpretacion">www.lavanguardia.com/libros/genero/traduccion-e-in…</a> .</div>
+  <div class="hang"><i>Untranslating Machines: A Genealogy for the Ends of Global Thought.</i> London: Rowland &amp; Littlefield International, 2017. <a href="https://www.rowmaninternational.com/book/untranslating_machines/3-156-a22b8272-5d7c-41ef-a473-1090b5073dd1">rowmaninternational.com</a></div>
+  <div class="note">— Review in <i>Tropelías. Revista de Teoría de la Literatura y Literatura Comparada</i> 31 (2019), 476-479.</div>
+  <div class="note">— Review essay by Brian O'Keeffe, <i>The Comparatist</i> 44 (2020), 332-353.</div>
+  <div class="note">— <i>Máquinas Intraductoras.</i> A translation into Spanish of <i>Untranslating Machines</i>, by Rodrigo Zamorano et al. Buenos Aires: Palinodia, 2023.</div>
+  <div class="hang"><i>“Contra todos los fueros de la muerte”: El suceso cervantino.</i> Buenos Aires: Editorial La Cebra, 2016.</div>
+  <div class="note">— Review in <i>Hispania</i> 101: 3 (2018), 463-465.</div>
+  <div class="note">— Review by Zachary Brandner and John Beusterien, "Jacques Lezra. <i>’Contra todos los fueros de la muerte': El suceso cervantino</i>." <i>Cervantes: Bulletin of the Cervantes Society of America</i>, 39:1, spring 2019.</div>
+  <div class="hang"><i>Wild Materialism: The Ethic of Terror and the Modern Republic</i>. New York: Fordham University Press, 2010. <a href="https://doi.org/10.5422/fso/9780823232352.001.0001">doi.org/10.5422/fso/9780823232352.001.0001</a></div>
+  <div class="note">— Reviews in <i>Choice</i> (April 2011: “Recommended”), <i>Umbra</i> (Fall 2011), <i>Journal for Cultural Research</i> (Spring 2012).</div>
+  <div class="note">— <i>Materialismo salvaje: La ética del terror y la república moderna.</i> Madrid: Siglo XXI/Biblioteca Nueva, 2012. A translation into Castilian Spanish, by Javier Rodríguez, of <i>Wild Materialism: The Ethic of Terror and the Modern Republic</i>. With a new Introduction by Étienne Balibar.</div>
+  <div class="note">— Reviews in <i>Diario de Sevilla</i> and <i>Diario de Cádiz</i> (<a href="http://www.diariodesevilla.es/article/delibros/1421011/vivir/y/ser/terror.html">www.diariodesevilla.es/article/delibros/1421011/vi…</a>), <i>Ágora: Papeles de filosofía</i> (Spring 2013).</div>
+  <div class="note">— 野性唯物主义. Beijing: Beijing University Press, 2013. A translation into Chinese, by Wang Qin, of <i>Wild Materialism: The Ethic of Terror and the Modern Republic.</i> With one new chapter; Étienne Balibar’s Introduction to <i>Materialismo Salvaje</i>; and a new Foreword.</div>
+  <div class="hang"><i>Unspeakable Subjects: The Genealogy of the Event in Early Modern Europe</i>. Stanford: Stanford University Press, 1997.</div>
+  <div class="note">— Reviews in: <i>Cervantes</i>, <i>MLQ</i>, <i>Bibliothèque d’Humanisme et de la Renaissance</i>, <i>Shakespeare Studies</i>, <i>The Comparatist, Modern Philology</i>, <i>Shakespeare Survey.</i></div>
+</section>
+
+<section id="bibliography-edited-volumes">
+  <h2><span class="n">05</span>Bibliography — Edited Volumes</h2>
+  <div class="hang">Ed., with José Luis Villacañas, Erin Graff Zivin, and Alberto Moreiras. <i>Terror. La perspectiva hispana.</i> Madrid: Escolar, 2020.</div>
+  <div class="hang">Ed., with Stathis Gourgouris and Ann Stoler. <i>Thinking with Balibar: A Lexicon of Conceptual Practice</i>. New York: Fordham University Press, 2020. <a href="https://doi.org/10.5422/fordham/9780823288519.001.0001">doi.org/10.5422/fordham/9780823288519.001.0001</a></div>
+  <div class="hang">Ed., with Tara Mendola. <i>Allegory and Political Representation.</i> A special issue of <i>Yearbook of Comparative Literature, YCL 61</i> (2015). 2017.</div>
+  <div class="hang">Ed., with Liza Blake. <i>Lucretius and Modernity.</i> New York: Palgrave Macmillan, 2016. <a href="https://doi.org/10.1007/978-1-137-56657-7">doi.org/10.1007/978-1-137-56657-7</a></div>
+  <div class="hang">Ed., with Emily Apter and Michael Wood. <i>Dictionary of Untranslatables: A Philosophical Lexicon.</i> Princeton: Princeton University Press. February 2014. <a href="https://press.princeton.edu/books/hardcover/9780691138701/dictionary-of-untranslatables">press.princeton.edu</a> A translation into English of <i>Vocabulaire Européen des Philosophies</i>, ed. Barbara Cassin. Paris: Éditions du Seuil, 2004. Winner of a 2015 Outstanding Reference Sources Award, Reference and User Services Association, American Library Association; One of The Guardian's Best Books of 2015; One of The Times Literary Supplement's Books of the Year 2014; One of The Times Higher Education Supplement's Books of the Year 2014; One of Choice's Outstanding Academic Titles for 2014.</div>
+  <div class="note">— Reviewed by Adam Gopnik, <i>The New Yorker.</i></div>
+  <div class="note">— Reviewed by Christopher Prendergast, <i>London Review of Books.</i></div>
+  <div class="note">— Reviewed by Tim Crane, <i>The Times Literary Supplement.</i></div>
+  <div class="note">— Reviewed by Douglas Kerr, <i>South China Morning Post.</i></div>
+  <div class="note">— Review essay by Lucie Mercier, <i>Theory, Culture &amp; Society</i> 33:7–8 (2016), 355–360.</div>
+  <div class="note">— Reviewed by Michael Punt, <i>Leonardo</i> / <i>Leonardo Reviews</i> (ISAST), May 2022.</div>
+  <div class="note">— Also reviewed in <i>Asymptote</i> and <i>The Independent.</i></div>
+  <div class="hang">Ed. <i>Spanish Republic</i>. A special issue of <i>Journal of Spanish Cultural Studies</i> 6:2 (2005). Includes an “Editor’s Introduction: Distracted Republic,” by Jacques Lezra.</div>
+  <div class="hang">Ed., with Georgina Dopico Black. <i>Sebastián de Covarrubias: Suplemento al ‘Tesoro de la lengua castellana, o española’</i>. A transcription of Covarrubias’s manuscript “Suplemento” (after 1611), with an introduction and critical apparatus, by Jacques Lezra and Georgina Dopico-Black. Madrid: Polifemo, 2001. Reviews in: <i>ABC</i> (5/20/01); “A Dictionary of Español,” <i>Chronicle of Higher Education</i> (5/25/01); <i>Ronda Iberia</i> (Summer 2001); “Autobiografía de la lengua,” <i>Babelia: Suplemento Cultural, El País</i> (8/11/01).</div>
+  <div class="hang">Ed. <i>Depositions: Althusser, Balibar, Macherey and the Labor of Reading</i>. New Haven: Yale University Press, 1995. A special issue of <i>Yale French Studies</i>, <i>YFS</i> 88 (1995). 228 pp.</div>
+  <div class="note">— Review in <i>The French Review</i>.</div>
+</section>
+
+<section id="articles-chapters-review-essays-conference-proceedings">
+  <h2><span class="n">06</span>Articles, Chapters, Review Essays, Conference Proceedings</h2>
+  <div class="hang">99. “Del defecto de las instituciones.” <i>Bellas Letras: Semanario Político-cultural</i>, 3/25/2025. Santiago, Chile. Online at <a href="https://bellasletras.cl/1209-2/">bellasletras.cl/1209-2</a></div>
+  <div class="hang">98. “Magna parens terra est.” In “Radical Aesthetics: Imagining, Organising, Enacting Democratic Futures.” <i>Krisis</i> 45:1 (2025). Pp. 91-104. <a href="https://krisis.eu/article/view/42408">krisis.eu/article/view/42408</a></div>
+  <div class="hang">97. “Du Reste du deuil. ” In Claire Buchbinder, ed. <i>Nurith Aviv: Filmer la parole.</i> Paris: Éxils, 2025. Pp. 218-220.</div>
+  <div class="hang">96. “Triomphes d’Épicure.” In Elias Jabre et al., eds. <i>Plus d'une discipline: actualités de La vie la mort</i>, Paris: Hermann, 2024. Pp. 271-279.</div>
+  <div class="hang">95. <i>“Lacrimae rerum:</i> Institution of Grief.” In Mario Telò and Andrew Benjamin, eds., <i>Niobes: Antiquity Modernity Critical Theory.</i> Columbus, OH:Ohio State University Press, 2024. Pp. 223-237.</div>
+  <div class="hang">94. “’[C]ounting your heads / As I’m making the beds’: Piratesthetics, Weill-Brecht to Simone.” In Laura Chiesa, ed. <i>Resonances Against Fascism: Modernist and Avant-Garde Sounds from Kurt Weill to Black Lives Matter.</i> SUNY Press, 2023. Pp. 35-48.</div>
+  <div class="hang">93. “Like.” <i>Political Concepts</i> (2023). At <a href="https://www.politicalconcepts.org/like-jacques-lezra/">www.politicalconcepts.org/like-jacques-lezra</a></div>
+  <div class="hang">92. “Bad Laws: Torture Yoo.” In <i>Left Theory and the Alt-Right.</i> Ed. Jeffrey R. Di Leo and Sophia McClennen. New York: Routledge, 2023. Pp. 163-171.</div>
+  <div class="hang">91. “Instituciones defectivas: Un protocolo para la república.” <i>Enrahonar</i> 71 (2023), 1-21. <a href="https://doi.org/10.5565/rev/enrahonar.1484">doi.org/10.5565/rev/enrahonar.1484</a></div>
+  <div class="hang">90. “Institución del duelo.” <i>Palabra y razón</i> 23 (2023), 279-301.</div>
+  <div class="hang">89. “One Badiou?: Parodies of Philosophy.” <i>JFFP: Journal of French and Francophone Philosophy</i> 30: 1 (2022), 1-16. <a href="https://doi.org/10.5195/jffp.2022.1006">doi.org/10.5195/jffp.2022.1006</a></div>
+  <div class="hang">88. 「警察の審級――不完全な制度について ("Keisatsu no shinkyu: fukanzen na seido nitsuite,” “Instance of the police: on defective institutions.” Trans. Yuki Ueda. In『主権の諸条件』(<i>Shuken no sho jouken</i>). Tokyo: University of Tokyo Press, 2022. Pp. 5-24</div>
+  <div class="hang">87. “Art and Class struggle: The Diagrammatic Imaginary.” <i>ArtMargins</i> 10.3 (2022), 99-103.</div>
+  <div class="hang">86. “The Schema of Institution.” <i>Philosophy Today</i>, 66:2 (2022), 385–404. <a href="https://doi.org/10.5840/philtoday202224443">doi.org/10.5840/philtoday202224443</a></div>
+  <div class="hang">85. “Defective Institutions, or, Critique.” In Thiele, Kathrin and Birgit Kaiser, eds. <i>Ends of Critique.</i> London: Rowland Littlefield, January 2022. Pp. 201-218.</div>
+  <div class="hang">84. “Du rien-pour-nous que la mort: Derrida Épicure.” <i>Síntesis: Revista de filosofía</i> IV:2 (2021), 131-140.</div>
+  <div class="hang">83. “The Diagrammatic Imaginary.” <i>Escritura e Imagen</i> 17 (2021), 287-290.</div>
+  <div class="hang">82. “Derrida en ‘América Latina.’” <i>Rizoma</i> 1:1 (2021), 34-47.</div>
+  <div class="hang">81. "El concepto que me consta: <i>Constant Performance.</i>" <i>JSCS</i> 20 (2021), 1-11.</div>
+  <div class="hang">80. "Insufficiency." <i>Interfere</i> 1:1 (2020). Online at <a href="https://interferejournal.org/current-issue/">interferejournal.org/current-issue</a>. Spanish translation, “Insuficiencia,” by Gonzalo Díaz Letelier. Pléyade 37:1 (2026), 117 – 141. Online at <a href="https://www.revistapleyade.cl/index.php/OJS/article/view/586/484">www.revistapleyade.cl/index.php/OJS/article/view/5…</a> .</div>
+  <div class="hang">79. "Introducción" and “Efeméride/Institución.” In <i>Terror. La perspectiva hispana</i>, eds. José Luis Villacañas, Erin Graff Zivin, Jacques Lezra, and Alberto Moreiras. Madrid: Escolar, 2020. Pp. 9-19 (“Introducción”). Pp. 161-168 (“Efeméride/Institución”).</div>
+  <div class="hang">78. “Relation.” In <i>Thinking with Balibar: A Lexicon of Conceptual Practice,</i> eds. Jacques Lezra, Stathis Gourgouris, and Ann Stoler. New York: Fordham University Press, 2020. Pp. 211-230. Video of the concept-talk in the Political Concepts Video Lexicon (Cogut Institute for the Humanities, Brown University), at <a href="https://youtu.be/Lc7oaI2y5MA">youtu.be/Lc7oaI2y5MA</a>.</div>
+  <div class="hang">77. "Introduction: '...beneath these clouds'" to Pablo Oyarzun, <i>Doing Justice: Three Essays on Walter Benjamin,</i> Tr. Stephen Gingerich. Cambridge (UK): Polity Press, 2020. Pp. <i>ix-xxix.</i></div>
+  <div class="hang">76. “Introduction” to Carlo Diano, <i>Form and Event</i>. Tr. Timothy Campbell. New York: Fordham University Press, 2020. Pp. 1-27.</div>
+  <div class="hang">75. “Le type espagnol.” In Kate Jenckes and Patrick Dove, eds. <i>YCL. Yearbook of Comparative Literature</i> 63 (2020), 138-159.</div>
+  <div class="hang">74. “<i>Malêtre</i>: de l’axiome de la traduction.” In “Étienne Balibar: Les singularisations de l'Universel,” ed. Susana Villavicencio. <i>Revue des Cahiers critiques de philosophie</i> 22 (2019), 173-182. Spanish translation by Francisca Gómez Germain in Balibar, <i>Universales,</i> tr. Lezra, Trujillo, Gómez Germain. (Santiago: Pólvora Editorial, 2021).</div>
+  <div class="hang">73. “Ragozine’s Beheading: Dramatic and Civil Logics of the European State-Form.” In M. A. Katritzky and Pavel Drábek, eds. <i>Transnational Connections in Early Modern Theatre</i>. Manchester: Manchester University Press, 2019. Pp. 242-259.</div>
+  <div class="hang">72. “Imaginary Labour.” In Marina S. Brownlee, ed. <i>Cervantes’ ‘Persiles’ and the Travails of Romance.</i> Toronto: University of Toronto Press, 2019. Pp. 223-242.</div>
+  <div class="hang">71. “Deshacerse (castral).” Introduction to Valeria Campos Salvaterra, <i>Comenzar con el terror: Ensayos sobre filosofía y violencia</i>. Santiago (Chile): Editorial Prometeo, 2019. Pp. 9-15.</div>
+  <div class="hang">70. “<i>Entonces—</i>Acotaciones al Hegel de Trujillo.” Introduction to Iván Trujillo, <i>Arte y Hostilidad: La estética hegeliana y la violencia del pensamiento.</i> Santiago (Chile): Editorial Pólvora, 2019. Pp. 9-17.</div>
+  <div class="hang">69. “El tipo español.” In “Contingencias.” Santiago (Chile): Editorial Mimesis. Online at: <a href="https://edicionesmimesis.cl/index.php/2019/08/21/el-tipo-espanol-borges-derrida-intraducibilidad-por-jacques-lezra/">edicionesmimesis.cl/index.php/2019/08/21/el-tipo-e…</a></div>
+  <div class="hang">68. “Necrophilology.” In Daniel Hoffman-Schwartz, ed. <i>Handsomely Done: Aesthetics, Politics, and Media After Melville.</i> Chicago: Northwestern University Press, 2019.</div>
+  <div class="hang">67. “De la naturaleza de las cosas de Marx.” <i>Escrituras americanas</i> 3:1 (2018), 190-240. (Expanded version of “On the Nature of Marx’s Things,” [52 below], translated into Spanish by Claudio Aguayo and Miguel Carmona.)</div>
+  <div class="hang">66. “Contrainstitución de la razón populista.” In ¿<i>El populismo por venir?</i>, ed. Ángel Loureiro. Madrid: Escolar y Mayo, 2018. Pp. 187-201.</div>
+  <div class="hang">65. “Better.” In <i>Political Concepts: A Critical Lexicon</i> (New School for Social Research)<i>,</i> v. 5:1: “The Trump Edition” (2018). Online at <a href="http://www.politicalconcepts.org/">www.politicalconcepts.org</a> .</div>
+  <div class="note">— “Conceptos políticos: ‘Mejor’.” Tr. into Spanish by Gonzalo Díaz-Letelier.¨ <i>Ficción de la Razón</i> November 25, 2024. Online at <a href="https://ficciondelarazon.org/2024/11/25/jacques-lezra-conceptos-politicos-mejor/">ficciondelarazon.org/2024/11/25/jacques-lezra-conc…</a> .</div>
+  <div class="hang">64. “Absolutización de las violencias, violencia de la absolutización: la universidad desde la contingencia.” Tr. Rodrigo Zamorano. In <i>La universidad (im)posible</i>, eds. Elizabeth Collingwood-Selby, Mary Luz Estupiñán, raúl rodríguez freire and Willy Thayer. Santiago: Ediciones Macul, 2018. Pp. 113-124.</div>
+  <div class="hang">63. “The Object of Allegory (A Polemic).” In <i>Allegory and Political</i> Representation, eds. Jacques Lezra and Tara Mendola. YCL61(2015). Pp. 86-102.</div>
+  <div class="hang">62. “Cervantes on ‘Derrida’: Hispanism in the Open.” In Erin Graff Zivin, ed. <i>The Marrano Specter: Derrida and Hispanism</i>. New York: Fordham University Press, November 2017. Pp. 15-30.</div>
+  <div class="hang">61. “Translation.” In Jay Bernstein, Adi Ophir, and Ann Stoler, eds., <i>Political Concepts: A Critical Lexicon.</i> New York: Fordham University Press. November 2017. A reprint of “Translation.” In <i>Political Concepts: A Critical Lexicon</i> (New School for Social Research)<i>,</i> v. 2, online at <a href="http://www.politicalconcepts.org/">www.politicalconcepts.org</a> ; full version in Hebrew translation, at <i>Mafte'akh</i> (University of Tel Aviv), <a href="http://mafteakh.tau.ac.il/en/">mafteakh.tau.ac.il/en</a> . Tr. Liron Mor. Pp. 208-231.</div>
+  <div class="hang">60. “Trumplatonism.” In <i>Translating Trump/Traduire Trump</i>. <i>Contemporary French &amp; Francophone Studies/SITES</i>. Vol. 21.5. New York, London: Routledge, 2017.</div>
+  <div class="hang">59. “Diese Unübersetzbarkeit, die (k)eine ist.” In Sage Anderson, Sebastian Edinger, Jakob C. Heller, and Emanuel John, eds., <i>Übergänge: Perspektivierungen aus Literaturwissenschaft, Kulturwissenschaft und Philosophie</i>. Würzburg: Königshausen &amp; Neumann, 2017. Pp. 193-208. (Translation into German, by Sage Anderson et al., of “This Untranslatability Which Is Not One.”)</div>
+  <div class="hang">58. “Uncountable Matters.” <i>Oxford Literary Review</i> 39:1 (2017), 17-41.</div>
+  <div class="hang">57. “Soberanía o traducción: las decisiones de Sancho.” Tr. Rodrigo Zamorano. In Juan Pablo Hormazábal, Josefina Rodríguez and Nicolás Vicente, eds. <i>El lugar de la literatura en el siglo XXI.</i> Valparaíso: Ediciones Universitarias de Valparaíso, 2016. Pp. 133-161.</div>
+  <div class="hang">56. “End of Translation.” In <i>Humanities Futures.</i> John Hope Franklin Humanities Institute, Duke University. Available online at <a href="https://humanitiesfutures.org/papers/end-of-translation/">humanitiesfutures.org/papers/end-of-translation</a> .</div>
+  <div class="hang">55. “La ética del terror.” (Reprint of ch. 1 of <i>Materialismo salvaje.</i>) In <i>Geroratutako bakea: Erakusketa baten inguruko dokumentu eta testuak = La paz aplazada: Documentos y ensayos en torno a una exposición.</i> Artium (Barcelona): Fundació Antoni Tàpies, L.G. (2018).</div>
+  <div class="hang">54. “Terror” and “Translation.” In Mercedes Bunz, Birgit M. Kaiser and Kathrin Thiele (eds.), <i>Symptoms of the Planetary Condition: A Critical Vocabulary</i>. Lüneburg: Meson Press, 2016. Pp. 211-217 and 223-231.</div>
+  <div class="hang">53. 雅克·莱兹拉：“不可数的物质” [Bukeshu de wuzhi]. Trans. by Qin Wang of “Uncountable Matters.” <i>Journal of Hangzhou Normal University</i> 5 (2016), 24-34.</div>
+  <div class="hang">52. “On the Nature of Marx’s Things.” In <i>Lucretius and Modernity.</i> Ed. Jacques Lezra and Liza Blake. New York: Palgrave Macmillan, 2016. 125-143.</div>
+  <div class="hang">51. “Foreword.” To José Luis Villacañas, <i>Populismo.</i> Madrid: La Huerta Grande, 2015. Pp. 9-11.</div>
+  <div class="hang">50. “<i>Corpora caeca:</i> Discontinuous Sovereignty in <i>Il Principe.</i>” In <i>The Radical Machiavelli: Politics, Philosophy and Language.</i> Ed. Filippo del Lucchese, Fabio Frosini and Vittorio Morfino. Leiden: Brill, 2015. Pp. 128-143.</div>
+  <div class="hang">49. “On Contingency in Translation.” In <i>Early Modern Cultures of Translation.</i> Eds. Karen Newman and Jane Tylus. Philadelphia: University of Pennsylvania Press, 2015. 153-174.</div>
+  <div class="hang">48. “This Untranslatability Which is Not One.” <i>Paragraph</i> 38:2 (2015), 174-188. <a href="https://doi.org/10.3366/para.2015.0156">doi.org/10.3366/para.2015.0156</a></div>
+  <div class="hang">47. “The Animal in Translation.” <i>Postmodern Culture</i> 24.1, September 2013 (March 2015). At <a href="https://muse.jhu.edu/journals/postmodern_culture/v024/24.2.lezra.html">muse.jhu.edu/journals/postmodern_culture/v024/24.2…</a> .</div>
+  <div class="hang">46. “Bestialität: Vermittlung <i>more ferarum</i>.” In <i>Tiere als Medium und Obsession. Zur Politik des Wissens von Mensch und Tier in Literatur, Wissenschaft und Okkultismus um 1900</i>. Eds. Cornelia Ortlieb, Patrick Ramponi, and Jenny Willner. Tr. by Barbara Natalie Nagel. Berlin: Neofelis, 2015. 303-316.</div>
+  <div class="hang">45. “Bestiality: Mediation <i>More Ferarum</i> in Jensen and Freud.” In <i>Flirtations: Rhetoric and Aesthetics This Side of Seduction.</i> Eds. Daniel Hoffman-Schwartz, Barbara Natalie Nagel, and Lauren Shizuko Stone. New York: Fordham University Press, 2015. 125-135.</div>
+  <div class="hang">44. “Helen’s List.” <i>PMLA</i> 130:1 (January 2015), 163-166. <a href="https://doi.org/10.1632/pmla.2015.130.1.163">doi.org/10.1632/pmla.2015.130.1.163</a></div>
+  <div class="hang">43. “Post-hegemonía/Contingencia.” In <i>Post-hegemonía. El Final de un Paradigma de la Filosofía Política Contemporánea en América Latina.</i> Eds. José Luis Villacañas and Rodrigo Castro Orellana. Madrid: Editorial Biblioteca Nueva, 2014. Pp. 113-123.</div>
+  <div class="hang">42. "Gegenstände in der Übersetzung. Eine Zukunft der Kritik." In <i>Gegen/Stand der Kritik</i>. Eds. Andrea Allerkamp, Pablo Valdivia Orozco, and Sophie Witt. Tr. Pablo Valdivia Orozco. Zürich/Berlin: diaphanes, 2014. Pp. 29-48.</div>
+  <div class="hang">41. “Assez, assez de vérité.” In <i>Les Pluriels de Barbara Cassin: Ou le partage des équivoques.</i> Ed. Philippe Büttgen, Michèle Gendreau-Massaloux and Xavier North. Paris: Éditions le Bord de l’eau, 2014. Pp. 117-129</div>
+  <div class="hang">40. “Trade in Exile.” In <i>Transnational Mobilities in Early Modern Theater.</i> Eds. Rob Henke and Eric Nicholson. Aldershot, UK: Ashgate Press, 2014. Pp. 199-216.</div>
+  <div class="hang">39. “El caso del soberano en el inconsciente: La escena primaria de la teología política.” <i>Res Publica. Revista de Historia de las Ideas Políticas.</i> 17:1 (2014), 151-179.</div>
+  <div class="hang">38. “Enough.” In <i>Political Concepts: A Critical Lexicon</i> (New School for Social Research)<i>,</i> v. 3, online at <a href="http://www.politicalconcepts.org/">www.politicalconcepts.org</a> .</div>
+  <div class="hang">37. “Machiavelli’s <i>The Prince,</i> ch. XXV.” A video commentary. Available online at <a href="http://www.brunel.ac.uk/sss/politics/research-groups-and-centres/machiavelli/the-prince/chapter-25">www.brunel.ac.uk/sss/politics/research-groups-and-…</a> .</div>
+  <div class="hang">36. “Geography.” In <i>Christopher Marlowe in Context</i>. Eds. Emma Smith and Emily Bartels. Cambridge: Cambridge University Press, 2013. Pp. 125-137.</div>
+  <div class="hang">35. “The Disciplining of don Quijote and the Discipline of Literary Studies.” <i>eHumanista/Cervantes</i> 1 (2012), 488-513. Online at <a href="http://www.ehumanista.ucsb.edu/Cervantes/volume%201/index.shtml">www.ehumanista.ucsb.edu/Cervantes/volume%201/index…</a></div>
+  <div class="hang">34. “Translation.” In <i>Political Concepts: A Critical Lexicon</i> (New School for Social Research)<i>,</i> v. 2, online at <a href="http://www.politicalconcepts.org/">www.politicalconcepts.org</a> ; full version in Hebrew translation, at <i>Mafte'akh</i> (University of Tel Aviv), <a href="http://mafteakh.tau.ac.il/en/">mafteakh.tau.ac.il/en</a> . Tr. Liron Mor.</div>
+  <div class="hang">33. “The Primal Scenes of Political Theology.” In <i>Political Theology and Early Modernity.</i> Ed. Julia Lupton and Graham Hammill. Chicago: University of Chicago Press, 2012. Pp. 183-212.</div>
+  <div class="hang">32. “Adorno’s Monsters.” In <i>Escape to Life: German Intellectuals in New York: A Compendium on Exile after 1933.</i> Eds. Eckart Goebel and Sigrid Weigel. Berlin: De Gruyter, 2012. 27-54.</div>
+  <div class="hang">31. “The Futures of Comparative Literature.” <i>Theoretical Studies in Literature and Art</i> (Shanghai), January 2012, 82-89.</div>
+  <div class="hang">30. “La mora encantada: Covarrubias en el alma de España.” <i>Académica</i>, Boletín de la Real Academia Conquense de Artes y Letras, 6 (January 2011), 459-493. (A reprint of “La mora encantada: Covarrubias en el alma de España,” from <i>Sebastián de Covarrubias: Suplemento al ‘Tesoro de la lengua castellana, o española,’</i> above).</div>
+  <div class="hang">29. “A New Cultural Studies, or, Fratricide.” <i>Journal of Spanish Cultural Studies</i> 11:3-4 (2010), 277-289.</div>
+  <div class="hang">28. “The Pleasures of Infanticide.” <i>Qui Parle</i> 19:1 (2010), 153-180.</div>
+  <div class="hang">27. “Hispanism: <i>disciplina moriendi.</i>” “Afterword” to <i>Death and Afterlife in the Early Modern Hispanic World.</i> Eds. John Beusterien and Constance Cortez. <i>Hispanic Issues Online</i> 7<i>,</i> 2010. At <a href="http://hispanicissues.umn.edu/">hispanicissues.umn.edu</a> .</div>
+  <div class="hang">26. “’Want-wit’ Discipline.” <i>Shakespeare Quarterly</i> 61:2 (2010), 240-245.</div>
+  <div class="hang">25. “Marranes que nous sommes?” <i>Rue Descartes</i> 66 (2009), 44-57.</div>
+  <div class="hang">24. “Filología y Falange.” In <i>USA Cervantes. Treinta y nueve cervantistas de la academia norteamericana.</i> Eds. Georgina Dopico and Francisco Layna. Madrid: Polifemo, 2009. Pp. 761-797.</div>
+  <div class="hang">23. “’A Spaniard Is No Englishman’: The Ghost of Spain and the British Imaginary.” In “Intricate Alliances: Early Modern Spain and England,” ed. Marina Brownlee. A special issue of <i>Journal of Medieval and Early Modern Studies</i> 39:1 (2009),119-141.</div>
+  <div class="hang">22. “The Indecisive Muse: Ethics in Translation and the Idea of History.” <i>Comparative Literature</i> 60:4 (2008), 301-330.</div>
+  <div class="hang">21. “Translated Turks on the Early Modern Stage.” In <i>Theater Crossing Borders: Transnational and Transcultural Exchange in Early Modern Drama</i>. Eds. Robert Henke and Eric Nicholson. Aldershot, UK: Ashgate Press, 2008. Pp. 159-180.</div>
+  <div class="hang">20. “<i>Phares</i>, or <i>Divisible</i> Sovereignty.” In <i>Sovereign, Citizens, and Saints: Political Theology and Renaissance Literature.</i> Eds. Julia Reinhard Lupton and Graham Hammill. A Special Issue of <i>Religion and Literature</i> (38:3, Autumn 2006), 13-39. Longer, revised version in <i>Wild Materialism: The Ethic of Terror and the Modern Republic.</i></div>
+  <div class="hang">19. “Last Summers in Tangier: Immigration and Colonial Melancholia.” In <i>Voices of Tangier</i>. Ed. Khalid Amine et al. Tangier: Abdelmalek Essâdi University, 2006. Pp. 17-23.</div>
+  <div class="hang">18. “Sade on Pontecorvo.” <i>Discourse</i> 26:3 (Fall 2005), 48-75. Revised version in <i>Wild Materialism: The Ethic of Terror and the Modern Republic.</i></div>
+  <div class="hang">17. “Nationum Origo.” In <i>Nation, Language and the Ethics of Translation</i>. Eds. Sandra Bermann and Michael Wood. Princeton: Princeton University Press, 2005. Pp. 203-229.</div>
+  <div class="hang">16. “The Ethic of Terror in Radical Democracy.” <i>Arizona Journal of Hispanic Cultural Studies</i> 7 (2003), 173-93 (appeared January 2005). Longer, revised version in <i>Wild Materialism: The Ethic of Terror and the Modern Republic.</i></div>
+  <div class="hang">15. “Unrelated Passions.” <i>Differences</i> 14:1 (Spring 2003), 74-87.</div>
+  <div class="hang">14. “Immanuel Kant, G.W.F. Hegel, and German Idealist Philosophy.” In <i>The Edinburgh Encyclopedia of Literary Criticism and Theory 1945-2000</i>. Ed. Julian Wolfreys. Edinburgh: Edinburgh University Press, 2002.</div>
+  <div class="hang">13. “Disastrous Looking.” ALH 12:3 (Summer 2000), 407-416.</div>
+  <div class="hang">12. “’La mora encantada’: Covarrubias in the Soul of Spain.” <i>Journal of Spanish Cultural Studies</i> 1:1 (February 2000), 5-30 (longer version, in Spanish, included as part of the introduction to <i>Sebastián de Covarrubias: Suplemento al ‘Tesoro de la lengua castellana, o española’</i>, above).</div>
+  <div class="hang">11. “La economía política del alma.” In <i>‘En un lugar de la Mancha’: Estudios en honor de Manuel Durán</i>. Eds. Roberto González-Echevarría and Georgina Dopico-Black. Salamanca: Colegio de España, 1999. Pp. 149-78.</div>
+  <div class="hang">10. “How to Read <i>How to Write</i>.” <i>Modernism/Modernity</i> 5:1 (1998), 117-29. (Published with responses from Charles Altieri and Linda Voris.)</div>
+  <div class="hang">9. “Odontologies.” In <i>Madness, Melancholy, and the Limits of the Self</i>. <i>Graven Images</i> 3 (1996), 90-102.</div>
+  <div class="hang">8. "Spontaneous Labor" and Editor's Introduction: "Labors of Reading.” In <i>Depositions: Althusser, Balibar, Macherey and the Labor of Reading</i>, ed. Jacques Lezra (above). 78-117 and 1-5. Longer version of "Spontaneous Labor" included in <i>Wild Materialism: The Ethic of Terror and the Modern Republic</i>.</div>
+  <div class="hang">7. "Freud's Sickle.” <i>Yale Journal of Criticism</i> 8 (1995), 59-101. Revised version in <i>Unspeakable Subjects</i>.</div>
+  <div class="hang">6. "Foucault's Perfection.” <i>Contemporary Literature</i> 35:3 (1994), 593-623.</div>
+  <div class="hang">5. "El cíclope.” Editor's introduction to <i>Visión y ceguera</i>.</div>
+  <div class="hang">4. "'The lady was a litle peruerse': The 'Gender' of Persuasion in Puttenham's <i>Arte of English Poesie</i>.” In <i>Engendering Men: The Question of Male Feminist Criticism</i>. Eds. Joseph Boone and Michael Cadden. New York: Routledge, 1990. Pp. 53-65.</div>
+  <div class="hang">3. "Pirating reading: The Appearance of History in <i>Measure for Measure</i>." <i>ELH</i> (1989), 255-92. Reprinted in <i>Shakespearean Criticism Yearbook</i> 13 (1990), 112-127. Longer version in <i>Unspeakable Subjects</i>.</div>
+  <div class="hang">2. "Squared circles, encircling bowls: Reading Figures in <i>Tres Tristes Tigres</i>.” <i>Latin American Literary Review</i> 16:31 (1988), 6-23.</div>
+  <div class="hang">1. "La estética del poder: los tiempos de la promesa en Don Juan Manuel.” <i>Cuadernos para investigación de la literatura hispánica</i> 8 (1987), 63-74.</div>
+</section>
+
+<section id="translations">
+  <h2><span class="n">07</span>Translations</h2>
+  <div class="hang">“’El más eficaz defensor de la soberanía ‘: El diálogo oculto entre Arendt y Schmitt sobre la soberanía,” by Viktoria Huegel. Translated into Spanish by Jacques Lezra. In <i>Carl Schmitt: New Readings on Dictatorship, Sovereignty, and the Concept of the Political</i>, ed. Santiago M. Zarria. Lima, Peru: Central University of Ecuador Press, 2026.</div>
+  <div class="hang">“Interview with Nurith Aviv.” In <i>Presskit for ‘Prénoms,’</i> dir. Nurith Aviv. Translated into English by Jacques Lezra. Les Films D’Ici, 2025.</div>
+  <div class="hang"><i>The One: Descartes, Plato, Kant,</i> by Alain Badiou. Translated into English by Jacques Lezra, with Susan Spitzer. New York: Columbia University Press, 2023. Reviewed by Hassan Melehy (University of North Carolina at Chapel Hill), <i>H-France Review</i> 24 (September 2024), no. 59.</div>
+  <div class="hang"><i>Universales: Feminismo, deconstrucción, traducción,</i> by Étienne Balibar. Translated into Castilian Spanish and with postscript essays by Jacques Lezra, Iván Trujillo, and Francisca Gómez. Santiago (Chile): Pólvora Editores, 2021.</div>
+  <div class="hang">Selections from María Zambrano, <i>Pueblo y Democracia.</i> In <i>María Zambrano Amongst the Philosophers: A Reconsideration</i>, ed. by Mari Paz Balibrea, Francis Lough, and Antolín Sánchez Cuervo. <i>History of European Ideas</i> 44:7-8 (2018). A translation into English by Jacques Lezra. Available at <a href="https://doi.org/10.1080/01916599.2018.1517002">doi.org/10.1080/01916599.2018.1517002</a> .</div>
+  <div class="hang">“’God is God’: Essay on the Violence of Tautological Propositions,” by Stanislas Breton. A translation into English by Jacques Lezra of Breton’s “’Dieu est Dieu’: Essai sur la violence des propositions tautologiques,” in Stanislas Breton, <i>Philosophie buissonnière</i> (Grenoble: Millon, 1989), 133-140. In “Allegory and Political Representation.” A special issue of <i>Yearbook of Comparative Literature</i> (2017), pp. 203-211.</div>
+  <div class="hang"><i>Visión y ceguera</i>, by Paul de Man. A translation into Spanish (with Hugo Rodríguez Vecchini) of de Man's <i>Blindness and Insight</i>. With an introduction, bibliography and notes by Jacques Lezra and Hugo Rodríguez Vecchini. Puerto Rico: Editorial Universitaria de Puerto Rico, 1991; 1992. 365pp + ci pages.</div>
+</section>
+
+<section id="work-forthcoming-under-contract-or-in-progress">
+  <h2><span class="n">08</span>Work Forthcoming, Under Contract, or In Progress</h2>
+  <h3>Books, collections of essays</h3>
+  <div class="hang"><i>De la deconstrucción del fascismo. Leer con Paul de Man</i>. Forthcoming 2026, Santiago: Ediciones Macul.</div>
+  <div class="hang"><i>The Politics of Little Words.</i> (Under consideration)</div>
+  <div class="hang">“¿Cómo se piensa la IA?” Co-editor (with Gonzalo Díaz Letelier and Lucila Tosolino), special issue of <i>Pléyade: Revista de Humanidades y Ciencias Sociales</i> 40 (2027). (In preparation.)</div>
+  <div class="hang"><i>Accidental Modernity: The Drama of Translation Between Spain and England, 1499-1625.</i> (In preparation.)</div>
+  <div class="hang"><i>Sebastián de Covarrubias: Biografía documental y crítica</i>, with Georgina Dopico. Madrid: Polifemo. (Under contract.)</div>
+  <h3>Articles, occasional essays</h3>
+  <div class="hang">“¿En Pa-?” Introduction to Andrés Ajens, <i>La Máscara Más Cara (De Un Baciyelmo En Pausa)</i> Santiago, Chile (2026).</div>
+  <div class="hang">“Can There Be Populist Institutions?”’ In Viktoria Huegel, ed. <i>Populist Movements and Democratic leadership</i>. Forthcoming, Routledge 2026.</div>
+  <div class="hang">“Derrida as an ‘American’.” In Catherine Malabou, ed., “Memoires For Jacques Derrida.” <i>Derrida Today.</i> Forthcoming inFall 2027.</div>
+  <div class="hang">“Atroce économie: Char” In <i>Futures of Resistance: Translating the (Untranslatable) wartime poetry of Rene Char</i>, ed. Sandra Bermann and Michael Wood. Forthcoming.</div>
+  <h3>Scholarship about my work, press and interviews (sel.)</h3>
+  <div class="hang">“Disciplina moriendi: Entrevista a Jacques Lezra por Inger Flem Soto.” In <i>Esferas</i> 17 (April 30, 2026), 80-88.</div>
+  <div class="hang">Roundtable discussion about Jacques Lezra, <i>Defective Institutions: A</i> Protocol for the Republic. 2025 Convention of <i>SPEP</i>, the Society for Phenomenology and Existential Philosophy. With Jason Read (University of Southern Maine), Massimiliano Tomba (University of California Santa Cruz) and Elissa Marder (Emory University).</div>
+  <div class="hang">Dossier <i>Disciplina moriendi. Escrituras Americanas.</i> (2025) Essays about <i>Disciplina moriendi</i> by Valeria Campos, Matías Bascuñán, Alejandro Fieldbaum, Rodrigo Karmy and Marcela Rivera.</div>
+  <div class="hang">Valeria Campos and Matías Bascuñán, “Presentación: <i>Disciplina moriendi</i>,” in «Aporías de la traducción. Perspectivas Transdisciplinares», International colloquium organized by Niklas Bornhauser (UNAB), Inger Flem Soto (USC), Diego Fernández (UDP) and Manuel Ugalde-Duarte (UChile), September 2024.</div>
+  <div class="hang">Valeria Campos and Alejandro Fieldbaum, “Presentation: <i>Disciplina moriendi</i>.” Librería FCE (Valparaíso, Chile).</div>
+  <div class="hang">Rodrigo Karmy and Marcela Rivera, “Presentation: <i>Disciplina moriendi.</i>” Universidad Metropolitana de Ciencias de la Educación (Santiago, Chile).</div>
+  <div class="hang">Rubén Bracero Salvat, “Impression: The definition of an (auto)biography: Professor Jacques Lezra and Sebastián de Covarrubias.” University of Oxford Centre for Early Modern Studies. Online at <a href="https://earlymodern.web.ox.ac.uk/definition-autobiography-professor-jacques-lezra-and-sebastian-de-covarrubias">earlymodern.web.ox.ac.uk/definition-autobiography-…</a> .</div>
+  <div class="hang">Vanessa Gubbins, “Salvaje performance, soberana (in)decisión. Leyendo <i>República salvaje</i> de Jacques Lezra.” <i>Escrituras americanas.</i> Serie III (2024)<i>,</i> 159-168.</div>
+  <div class="hang">Oliver Feltham, “Interview with Jacques Lezra.” American University of Paris, 17th May 2022. In <i>S: Journal of the Circle for Lacanian Ideology Critique</i>, S 13 (2022): 15-30.</div>
+  <div class="hang"><i>Res Publica</i> 25: 1 (2022): <i>Monográfico sobre Jacques Lezra</i>. <a href="https://dialnet.unirioja.es/ejemplar/599019">dialnet.unirioja.es/ejemplar/599019</a> Ed. Juan Leal Ugalde, Sergio Villalobos-Ruminott. Essays by Erin Graff Zivin (“De la naturaleza de las cosas de Lezra,” 3-9); Matías Bascuñán (“Poder, representación, imaginación. El republicanismo salvaje de Jacques Lezra ante el fantasma de la soberanía,” 11-21); Gonzalo Díaz-Letelier (“Noema, institución y universidad en el giro de la principialidad a la axiomática. Jacques Lezra, necrofilología y deconstrucción afirmativa,” 23-30); Alejo Stark (“Marx, ciencia de la contingencia,” 31-39); Claudio Aguayo Bórquez (“Jacques Lezra: posición defectiva,” 41-48); Matias Beverinotti (“De lo vampírico a lo salvaje: mordida y política de las relaciones de producción capitalistas,” 49-57); Vanessa Gubbins (“Salvaje performance, soberana (in)decisión. Leyendo <i>República salvaje</i> de Jacques Lezra,” 59-64); Karen Benezra (“Sobre la transferencia: Lacan y Althusser,” 65-74); Sol Peláez (“El republicanismo como terror femenino,” 75-85); Juan Leal Ugalde (“El terror del plano especular: el nudo entre cine y materialismo salvaje,” 87-96); Sergio Villalobos-Ruminott (“República y poema,” 97-108).</div>
+  <div class="hang">“Remaining faithful to contingency. A dialogue with Jacques Lezra.” In <i>K. Revue trans-européenne de philosophie et arts</i> 6:1 (2021), 249-255. Available at <a href="https://revue-k.univ-lille.fr/numero-6-1-2021-lucretius-unfounded-nature-lucrezio-natura-senza-fondamento.html?fbclid=IwAR1mHMlXFgEP-w8wK6fjHokSYTYcciU965YCJ0by_B4sBCieEwkof-9pCPA">revue-k.univ-lille.fr/numero-6-1-2021-lucretius-un…</a></div>
+  <div class="hang">“La materia y el accidente. Conversación con Jacques Lezra y su pintura.” Interview with Paula Cucurella. DobleA Editores (Santiago, Chile). Available at <a href="https://dobleaeditores.cl/2020/12/15/paula-cucurella-la-materia-y-el-accidente-conversacion-con-jacques-lezra-y-su-pintura/?fbclid=IwAR0njnMS5K9vzZNZ7Y44_lkGYivaMF06BtX7Iw_OKQTTRn6luR51jHQbH6M">dobleaeditores.cl/2020/12/15/paula-cucurella-la-ma…</a></div>
+  <div class="hang">"La institución como objeto psicoanalítico." Yoica. September 28 2020 (Av. Alvaro Obregón 270, Colonia Hipódromo, Ciudad de México. C.P. 06100). Available at <a href="https://www.facebook.com/search/top/?q=yoica%20lezra&amp;epa=SEARCH_BOX">www.facebook.com/search/top/?q=yoica%20lezra&amp;e…</a> and <a href="https://www.youtube.com/watch?v=nSIUs9TrZQA&amp;ab_channel=YoicaAC">www.youtube.com/watch?v=nSIUs9TrZQA&amp;ab_channel…</a> )</div>
+  <div class="hang">"Objects in 'Relation': Speculative Realism, New Materialism, and Political Philosophy." Interview with Wang Qin. In <i>Journal of Modern Chinese Studies</i>, Vol. 5 (2018), 4-10</div>
+  <div class="hang">“Sovereignty, Subject, and Predication: An Interview with Jacques Lezra." Interview with Wang Qin. In <i>Reviews and Research on Chinese Literature</i> (现代中文学刊) 3 (2017)</div>
+  <div class="hang">“La filosofía internacional veranea en Cuenca.” An interview about “Pensamiento y Terror Social: El Archivo Hispano,” III Seminario Crítico-Político Transnacional. Real Academia Conquense de Artes y Letras. Cuenca, Spain. Cadena Ser Castilla-La Mancha. July 6, 2016. Available online at <a href="http://cadenaser.com/emisora/2016/07/06/ser_cuenca/1467818507_517053.html">cadenaser.com/emisora/2016/07/06/ser_cuenca/146781…</a></div>
+  <div class="hang">“Entrevista con Jacques Lezra.” An interview about <i>Materialismo salvaje,</i> with Iván Pinto. <i>El Desconcierto</i> (Santiago, Chile), “Cultura y Calle.” June 5, 2016.</div>
+  <div class="hang">Available online at <a href="http://www.eldesconcierto.cl/cultura-y-calle/2016/06/05/jacques-lezra-a-mi-me-interesa-pensar-como-se-pueden-crear-instituciones-y-conceptos-que-conserven-y-hagan-vivible-esa-diferencia-violenta/">www.eldesconcierto.cl/cultura-y-calle/2016/06/05/j…</a> . Reprinted in <a href="http://culturacanibal.blogspot.com/">culturacanibal.blogspot.com</a> .</div>
+  <div class="hang">“Translating the Untranslatable.” On “Please Explain.” <i>The Leonard Lopate Show,</i> WNYC. Friday, November 6, 2015. Available online at <a href="http://www.podcastone.com/pg/jsp/program/episode.jsp?programID=737&amp;pid=563745">www.podcastone.com/pg/jsp/program/episode.jsp?prog…</a> .</div>
+  <div class="hang">“Dossier: Conceptos defectivos y materialismo salvaje.” <i>Res publica,</i> November 2015. Collecting interviews of Jacques Lezra by Wang Qin and Claudio Aguayo; the Spanish translation of the foreword to 野性唯物主; and “<i>Materialismo salvaje:</i> Terror, concepto débil y república,” an essay about <i>Materialismo salvaje</i> by Claudio Aguayo.</div>
+  <div class="hang">“Materialismo y soberanía divisible. Entrevista con Jacques Lezra.” An interview about <i>Materialismo salvaje</i> with Claudio Aguayo. In <i>Demarcaciones: Revista Latinoamericana de estudios Althusserianos,</i> 3 (April 2015). At <a href="http://revistademarcaciones.cl/?page_id=606">revistademarcaciones.cl/?page_id=606</a></div>
+  <div class="hang">“How to Translate an Untranslatable Book.” <i>The Washington Post—PostEverything,</i> July 16, 2014. Online at <a href="http://www.washingtonpost.com/posteverything/wp/2014/07/16/how-to-translate-an-untranslateable-book/">www.washingtonpost.com/posteverything/wp/2014/07/1…</a></div>
+  <div class="hang">“Intraducible: (adj.) del latín, <i>'tradere'</i>...” An interview with Luis Alemany. <i>El Mundo</i> (Madrid), 6-17-2014, <i>EM2</i> : 67, online at <a href="http://www.elmundo.es/cultura/2014/06/17/539f1dcb268e3ed7478b4592.html">www.elmundo.es/cultura/2014/06/17/539f1dcb268e3ed7…</a></div>
+  <div class="hang">“Translating the Untranslatable: A Comparative Approach to Problems in Early Modern Literature.” A conversation with Jane Tylus. NYU-Florence, Dec. 22, 2014. Available online at <a href="https://www.youtube.com/watch?v=pSjw9S5PS0g">www.youtube.com/watch?v=pSjw9S5PS0g</a></div>
+  <div class="hang">“‘Fei zhuti’: dongwu, quexianxing gainian yu jijin gonghezhuyi: laizila jiaoshou fangtan” (“’Non-subjects’: Animal, the Defective Concept, and the Radical Communitarianism—An Interview with Jacques Lezra”). Interview with Wang Qin. <i>Hangzhou shifandaxue xuebao</i> (<i>Journal of Hangzhou Normal University</i>), no. 1 (Hangzhou: 2013).</div>
+  <div class="hang">“When Humanities Falter…” Remarks at “The Humanities and Personhood,” a faculty forum at the NYU Humanities Initiative, May 8, 2013, online at <a href="https://www.youtube.com/watch?v=xG8TNRgJYsk">www.youtube.com/watch?v=xG8TNRgJYsk</a> at 39’:58</div>
+  <div class="hang">“<i>Don Quixote.</i>” A one-hour interview aired on Wisconsin Public Radio’s University of the Air, February 27, 2005.</div>
+  <div class="hang">“Peeling Back the Layers of a Touchstone of Spanish Culture.” Peter Monaghan, <i>The Chronicle of Higher Education</i> 47.37 (2001): A18-9. Article concerning the publication of Covarrubias’s <i>Suplemento al ‘Tesoro de la lengua.</i>’</div>
+</section>
+
+<section id="dissertation">
+  <h2><span class="n">09</span>Dissertation</h2>
+  <div class="hang">"Icarus Reading: Trope, Trauma and Event in Shakespeare, Cervantes and Descartes," Thomas Greene and Roberto González Echevarría, directors. Department of Comparative Literature, Yale University. 1990.</div>
+</section>
+
+<section id="invited-guest-lectures-plenary-talks-and-conference-papers-since-2018">
+  <h2><span class="n">10</span>Invited Guest Lectures, Plenary Talks and Conference Papers (since 2018)</h2>
+  <div class="ent"><div class="when">May 2026</div><div class="what">“Dilapidar: Desvíos o transformaciones de la plusvalia en el ia-ceno.” A paper presented at the VI Coloquio Internacional Louis Althusser, Universidad de Los Lagos/ Universidad de Chile—Santiago, Chile.</div></div>
+  <div class="ent"><div class="when">February 2026</div><div class="what">“Alien (Values).” A paper presented at the annual convention of the American Comparative Literature Association, Palais des congrès de Montréal, Montreal, 26 February–1 March 2026.</div></div>
+  <div class="ent"><div class="when">December 2025</div><div class="what">“Fascismos.” Invited Guest Lecture. Centro de Investigaciones Interdisciplinarias en Ciencias y Humanidades, Seminario de Investigación Avanzada Estudios del Cuerpo (ESCUE). Universidad Nacional Autónoma de México.</div></div>
+  <div class="ent"><div class="when">October 2025</div><div class="what">“Alien Values.” Keynote presentation, conference on “Alienation in History, Estrangement in Language.” Università di Firenze DILEF, Florence, Italy.</div></div>
+  <div class="ent"><div class="when">September 2025</div><div class="what">“Fascismos: Del objeto de la literatura (Cómo leer a Paul de Man).” Seminar, Departamento de Filosofía, Universidad Metropolitana de Ciencias de la Educación, Santiago, Chile.</div></div>
+  <div class="ent"><div class="when">June 2025</div><div class="what">“Theatre as Tyrannicide as Theatre: Lope's <i>El divino africano</i>, Augustine and Anti-theatricalism.” A paper presented at “Theatre Without Borders 21,” Hotel Chellah, Tangier, Morocco.</div></div>
+  <div class="ent"><div class="when">May 2025</div><div class="what">“Paleo-resistances” (with Emily Apter). A paper presented at “Resistance and its Futures: Translating the (Untranslatable) Wartime Poetry of René Char.” A conference held at the Department of Comparative Literature, Princeton University.</div></div>
+  <div class="ent"><div class="when">April 2025</div><div class="what">“<i>Machines à fragments.</i>” Invited guest lecture, Laboratoire d’études et de recherches sur les Logiques Contemporaines de la Philosophie. Department of Philosophy. Université de Paris-8, Paris.</div></div>
+  <div class="ent"><div class="when">April 2025</div><div class="what">“Derrida in ‘America’.” A paper presented at “Memoires—for Jacques Derrida.” A conference held at the University of California—Irvine.</div></div>
+  <div class="ent"><div class="when">March 2025</div><div class="what">“<i>Magna parens terra est</i>:” The logic of catastrophism.” A paper presented at “Thinking with Wendy Brown: Democracy in Nihilistic Times.” Brighton. University of Brighton Center for Applied Philosophy, Politics, and Ethics (CAPPE) and School of Humanities and Social Science.</div></div>
+  <div class="ent"><div class="when">March 2025</div><div class="what">“Série événement/contingence/nécessité: Deleuze et Guattari.” Invited guest lecture, Séminaire “L’acte et la coupure.” Department of Philosophy. Université de Paris-8, Paris.</div></div>
+  <div class="ent"><div class="when">March 2025</div><div class="what">“What is Now? Sabotage, Hallucination?” A workshop at Center for Applied Philosophy, Politics, and Ethics (CAPPE). Brighton. University of Brighton.</div></div>
+  <div class="ent"><div class="when">March 2025</div><div class="what">“Ce qui reste à faire.” Atelier “Concepts politiques.” Paris. Université de Paris-8.</div></div>
+  <div class="ent"><div class="when">February 2025</div><div class="what">“Now.” A paper presented at “The End(s) of Democracy? Political Concepts.” Brown University.</div></div>
+  <div class="ent"><div class="when">December 2024</div><div class="what">“Now.” A paper presented at “Southern Political Concepts.” University of California—Irvine.</div></div>
+  <div class="ent"><div class="when">October 2024</div><div class="what">“Little Words.” A paper presented at “Urgencies: Political Concepts X.” New School for Social Research.</div></div>
+  <div class="ent"><div class="when">June 2024</div><div class="what">“All Eyes on Gaza.” A paper presented at “Theatre without Borders 20.” Amsterdam, The Netherlands.</div></div>
+  <div class="ent"><div class="when">March 2024</div><div class="what">“A Rule for Anarchism (Graeber or Malabou).” A paper read at the American Comparative Literature Association Conference Seminar “Reading Catherine Malabou’s <i>Stop Thief!</i>”, Montreal, CA.</div></div>
+  <div class="ent"><div class="when">March 2024</div><div class="what">“Translation as Institution.” Invited Guest Lecture, University of Illinois—Chicago. “Forum on 15.”</div></div>
+  <div class="ent"><div class="when">March 2024</div><div class="what">“Can there be ‘Populist’ institutions?” Keynote address, conference “Populist Movements and Democratic leadership.” Heidelberg University--Karl Jaspers Centre.</div></div>
+  <div class="ent"><div class="when">February 2024</div><div class="what">"Being Definitive: Early Modern Lexical Culture and the Politics of Conversion in Sebastián de Covarrubias's 1611 <i>Tesoro de la Lengua Castellana Española</i>": CEMS Masterclasses. Centre for Early Modern Studies, Oxford University.</div></div>
+  <div class="ent"><div class="when">January 2024</div><div class="what">"<i>Disciplina moriendi</i>: Derrida's Hispanism.” Invited Guest Lecture, Oxford University Spanish Research Seminar.</div></div>
+  <div class="ent"><div class="when">June 2023</div><div class="what">“Theatre of Abolition, Abolition of Theatre: Shiloë, Siloam.” A paper presented at “Theatre without Borders 19.” Verona, Italy.</div></div>
+  <div class="note">— “Strategies: Ecocide.” A paper presented at “Terra Critica X: Rural Imaginations.” Veenhuizen and Amsterdam (Netherlands).</div>
+  <div class="ent"><div class="when">March 2023</div><div class="what">“Waking up in the South, from the South.” A paper read at the American Comparative Literature Association Conference Seminar “Southern Concepts,” Chicago, IL.</div></div>
+  <div class="ent"><div class="when">November 2022</div><div class="what">“<i>Lacrimae rerum:</i> Del gesto mortal en filosofía.” Keynote address, Seminario <i>Políticas del gesto.</i> Pontificia Católica Universidad de Valparaíso/Universidad Diego Portales.</div></div>
+  <div class="ent"><div class="when">November 2022</div><div class="what">--“Traducir lo intraducible.” Invited Guest Lecture, Centro de Estudios en Literatura Comparada Maiorana (CELC, FFyL), Universidad Católica Argentina (Buenos Aires, Argentina).</div></div>
+  <div class="note">— “La institución <i>defectiva</i>.” Invited Guest Lecture, Facultad de Ciencias Religiosas y Filosóficas, Universidad Católica del Maule (Talca, Chile). Online at cutt.ly/CMV4hs0.</div>
+  <div class="ent"><div class="when">October 2022</div><div class="what">“Intuicionismo.” Invited Guest Lecture, Jornadas Américo Castro, “Historia y Aspectos del Vivir Hispánico (1885-1972),” Universidad Complutense de Madrid-Universidad Carlos III (Madrid).</div></div>
+  <div class="ent"><div class="when">June 2022</div><div class="what">“Vers l’institution du non-commun.” Plenary lecture, with a response by Étienne Balibar. Maison de l’Amérique Latine (Paris), under the joint auspices of Université de Paris-8, École Normale Supérieure, EHESS, and Université de Paris-1 (Sorbonne).</div></div>
+  <div class="ent"><div class="when">June 2022</div><div class="what">--“<i>Memento mori,</i> or, deflection.” Position paper delivered at “Terra Critica IX: Critical Transformations.” Universiteit Utrecht. Online at <a href="http://terracritica.net/publications/#2022">terracritica.net/publications/#2022</a></div></div>
+  <div class="ent"><div class="when">September 2021</div><div class="what">“ACAB.” Invited Guest Lecture, Centre for Applied Philosophy, Politics, and Ethics, University of Brighton.</div></div>
+  <div class="ent"><div class="when">July 2021</div><div class="what">“Qualified Immunity or Conditional Sovereignty.” Inaugural lecture, University of Tokyo Global Studies Initiative.</div></div>
+  <div class="ent"><div class="when">May 2021</div><div class="what">Discussant, “Spinoza After Marx.” Department of Germanic Languages &amp; Literatures, Jewish Studies Program, Program in Comparative Literature &amp; Theory, University of Pennsylvania.</div></div>
+  <div class="ent"><div class="when">November 2019</div><div class="what">"Defective Institutions: Or, Critique." Invited guest lecture and seminar, Brown University Pembroke Center seminar, "The Question of Critique."</div></div>
+  <div class="ent"><div class="when">July 2019</div><div class="what">"El tipo español: Derrida, Borges, intraducibilidad." Keynote address, Museo Nacional de Bellas Artes (Santiago, Chile). Conference on "Challenges of Translation. Translation’s Theoretical Issues, Practical Densities: Violence, Memory, and the Untranslatable.” Centro Interdisciplinario de Estudios en Filosofía, Artes y Humanidades de la Universidad de Chile (CIEFAH).</div></div>
+  <div class="ent"><div class="when">April 2019</div><div class="what">“‘[C]ounting Your Heads / As I’m Making the Beds’: ‘Piratesthetics,’ from Weill-Brecht to Simone.” Plenary talk, “Sounds: Avant-Garde, Modernism, Fascism. A symposium exploring the intersection of aesthetic experimentation and critical theory in connection to music and the work of Kurt Weill.” University at Buffalo Humanities Institute.e</div></div>
+  <div class="note">— “No Untranslatability, Not Now!” Invited guest lecture, University at Buffalo Department of Romance Languages.</div>
+  <div class="ent"><div class="when">April 2019</div><div class="what">--“No Untranslatability, Not Now!” Invited guest lecture at workshop on “Europe in Translation: Multilingualism in Theory and Practice.” Center for European Studies, University of Wisconsin—Madison.</div></div>
+  <div class="ent"><div class="when">March 2019</div><div class="what">“Spanish type, type of Babel.” A paper read at the American Comparative Literature</div></div>
+  <div class="ent"><div class="when">October 2018</div><div class="what">“Cervantes and Populism.” Department of Spanish, University of California—Santa Barbara. Invited public lecture.</div></div>
+  <div class="note">— "Pueblo frío, sujeto cruel: del masoquismo como virtud populista." Plenary address, conference on “Populism across Ethics, Aesthetics, and Politics.” University of California—Riverside.</div>
+  <div class="ent"><div class="when">August 2018</div><div class="what">“Cervantes, la Contrainstitución.” Instituto de Literatura y Ciencias del Lenguaje. Pontificia Universidad Católica de Valparaíso (Chile). Invited public lecture.</div></div>
+  <div class="ent"><div class="when">August 2018</div><div class="what">“Singular multitud: Breve manual para hacer de literaturas, filosofía." Centro de Estudios Avanzados, Universidad de Playa Ancha. Viña del Mar (Chile). Invited public lecture.</div></div>
+  <div class="ent"><div class="when">June 2018</div><div class="what">“Grounds for Materialism.” Public Talk and Master Class. Amsterdam Institute for Humanities Research (AIHR) / Amsterdam School for Cultural Analysis (ASCA). University of Amsterdam, Amsterdam.</div></div>
+  <div class="ent"><div class="when">June 2018</div><div class="what">--“The Right to Theatre, the Theatre of Rights.” A paper presented at “Theatre without Borders 14.” University of Hull Department of Drama. Hull, UK.</div></div>
+  <div class="ent"><div class="when">May 2018</div><div class="what">“De la ‘Soberanía’ de la Institución.” Plenary address, conference on "Latinoamérica en Perspectiva: nuevas conceptualizaciones en tiempos de cambio." Facultad de Filosofía, Universidad Complutense de Madrid.</div></div>
+  <div class="ent"><div class="when">May 2018</div><div class="what">--“Intensity: Abstraction.” A paper read at the Latin American Studies Association convention panel on “Aesthetics and Thought.” Barcelona.</div></div>
+  <div class="note">— “Malêtre, axioma.” A paper read at the V Seminario Crítico Político Transnacional. Facultad de Filosofía, Universidad Complutense de Madrid.</div>
+  <div class="ent"><div class="when">April 2018</div><div class="what">“The Ends of Populist Reason: Celluloid Cervantes.” Plenary talk at <i>JSCS@20: A Conference to Celebrate 20 Years of the Journal of Spanish Cultural Studies.</i> New York University.</div></div>
+  <div class="ent"><div class="when">March 2018</div><div class="what">“The <i>Grundrisse</i>.” Invited seminar, Program in Experimental Critical Theory, UCLA.</div></div>
+  <div class="ent"><div class="when">January 2018</div><div class="what">“‘[C]ounting Your Heads / As I’m Making the Beds’: ‘Piratesthetics,’ from Brecht to Simone.” A paper read at the Modern Languages Association convention, New York.</div></div>
+</section>
+
+<section id="other-publications-and-other-media">
+  <h2><span class="n">11</span>Other Publications and Other Media</h2>
+  <div class="hang">“Lettre Errante: Un Film de Nurith Aviv,” directed by Nurith Aviv (Paris, Les Films d’Ici). Translation and English subtitles.</div>
+  <div class="note">— Presentation 3/6/2024, Cinéma Les 3 Luxembourg</div>
+  <div class="hang">67 rue Monsieur le Prince, 75006 Paris.</div>
+  <div class="hang">“Des Mots Qui Restent: Un Film de Nurith Aviv,” directed by Nurith Aviv (Paris, Les Films d’Ici),. Translation and English subtitles.</div>
+  <div class="note">— Presentation 3/22/2022, with Barbara Cassin, Cinéma Les 3 Luxembourg</div>
+  <div class="hang">67 rue Monsieur le Prince, 75006 Paris.</div>
+  <div class="hang">“You three” (2020) Acrylic and gesso, 4’ x 5’. Cover image for Tara S. Mendola, <i>Strange Fire: Jewish Voices from the Pandemic.</i> Teaneck, New Jersey: BenYehuda Press, 2021. With “You Three,” an “Artist’s statement,” pp. 4-6.</div>
+  <div class="hang">“Redembrace” (2018) Acrylic, ink on canvas, 4’ x 5’. Cover image for Barbara N. Nagel, <i>Ambiguous Aggression in German Realism and Beyond: Flirtation, Passive Aggression, Domestic Violence</i></div>
+  <div class="hang">“Burning Cities 1” (2013) Oil on canvas, 3’ x 3’ Cover image for vv.aa., <i>Sujeto: Una categoría en disputa.</i> La Cebra: Buenos Aires, 2015.</div>
+  <div class="hang">"Blue Shadow" (2017) Acrylic and gesso on canvas, 40" x 30". Cover image for Roni Hennig, <i>On Revival: Hebrew Literature Between Life and Death.</i> Philadelphi: University of Pennsylvania Press, 2024.</div>
+  <div class="hang">“Lateral Red” (2016) Acrylic and mixed media, 4’ x 5’. Cover image for Ronald Mendoza-de Jesús, <i>Catastrophic Historicism: Reading Julia de Burgos Dangerously.</i> New York: Fordham University Press, 2023.</div>
+  <div class="hang">“An idea of order” (2019) Acrylic and ink on raw canvas, 5’ x 5’. Cover image for Carla Mazzio, ed. <i>Histories of the Future: On Shakespeare and Thinking Ahead.</i> Philadelphia: University of Pennsylvania Press, 2024.</div>
+</section>
+
+<section id="roundtables-and-public-discussions">
+  <h2><span class="n">12</span>Roundtables and Public Discussions</h2>
+  <div class="ent"><div class="when">May 2025</div><div class="what">“Philosophizing in Languages/Theorizing in Untranslatables.” Barbara Cassin in discussion with Emily Apter, Jacques Lezra (UC Riverside), John Hamilton (Harvard), Hent de Vries (NYU), Lydia Liu (Columbia). Maison Française, NYU.</div></div>
+  <div class="ent"><div class="when">April 2025</div><div class="what">Centro Primo Levi and Anthology Film Archives (New York). Post-screening conversation about Nurith Aviv's <i>Translating</i> (2011) and <i>Sacred Language, Spoken Language</i> (2008) with Nurith Aviv, Aviya Kushner, James Redfield, Ofer Dynes, and Moulie Vidas. Part of “Filming Words: A Retrospective of Nurith Aviv’s Films,” co-sponsored by the Fordham University Center for Jewish Studies, Centro Primo Levi, and the Fordham Center on Religion and Culture.</div></div>
+  <div class="ent"><div class="when">January 2021</div><div class="what"><i>Doing Justice</i>, a conversation with the author Pablo Oyarzun (University of Chile), Julia Ng (Goldsmiths, University of London), Paul North (Yale University), M. Ty (University of Wisconsin, Madison), moderated by Jacques Lezra (UC Riverside).</div></div>
+  <div class="ent"><div class="when">March 2015</div><div class="what">“The Mellon Languages Initiative.” Roundtable discussion. The Humanities Center, NYU.</div></div>
+  <div class="ent"><div class="when">October 2010</div><div class="what">“The Cosmopolitan Idea and Translation: A Conversation with Tahar ben Jelloun and David Damrosch.” NYU-Abu Dhabi Center, NY. Available online at <a href="https://www.youtube.com/watch?v=h0BK7rvY4p8">www.youtube.com/watch?v=h0BK7rvY4p8</a></div></div>
+  <div class="ent"><div class="when">May 2009</div><div class="what">“On Aggression: The Politics and Psychobiology of Evil.” Roundtable discussion with Richard Bernstein, Jacques Lezra, Edward Nersessian, Kent Reynolds, and Joel Whitebook. Philoctetes Center (New York), May 20, 2009. Available online at <a href="https://www.youtube.com/watch?v=7l7Qqhi5Jh0">www.youtube.com/watch?v=7l7Qqhi5Jh0</a></div></div>
+</section>
+
+<section id="professional-service-editorial">
+  <h2><span class="n">13</span>Professional Service — Editorial</h2>
+  <div class="hang bul">Editor, <i>Political Concepts</i> (New York).</div>
+  <div class="hang bul">Co-Director, Ediciones Macul (Santiago, Chile).</div>
+  <div class="hang bul">Co-editor, with Paul North, of IDIOM, a book series at Fordham University Press (New York).</div>
+  <div class="hang bul">Editorial Advisory Board, “History of the Present,” a book series at Edinburgh University Press (05/2026- ).</div>
+  <div class="hang bul">Editorial Board, “New Critical Humanities” (Rowman and Littlefield International).</div>
+  <div class="hang bul">Associate Editor, <i>Contemporary Literature</i>.</div>
+  <div class="hang bul">Member, editorial board, <i>JEMCS: The Journal for Early Modern Cultural Studies; Demarcaciones: Revista Latinoamericana de Estudios Althusserianos; Political Concepts; Parallax; Décalages: An Althusser Studies Journal; Interfere; Anales del Seminario de Historia de la Filosofía</i>; Colección “Discursos de la Post-modernidad” (Sevilla: ArCiBel); <i>Res Publica: Revista de Historia de las Ideas Políticas.</i></div>
+  <div class="hang bul">Advisory Board, <i>Exemplaria: Medieval / Early Modern / Theory</i> (11/2018-12/2019).</div>
+</section>
+
+<section id="other-professional-service">
+  <h2><span class="n">14</span>Other Professional Service</h2>
+  <div class="hang bul">Endorsement, Gisela Catanzaro, <i>Spectrology of Authoritarian Neoliberalism</i> (Polity Press, “Critical South” series), February 2026.</div>
+  <div class="hang bul">Manuscript and translation reviews for presses (sel.): Polity Press—review of the sample translation of Pablo Oyarzún, <i>Doing Justice</i> (07/2019); Polity Press—manuscript review, Gisela Catanzaro, <i>Spectrology of Authoritarian Neoliberalism</i> (10/2024).</div>
+  <div class="hang bul">External Review Committee, Department of Comparative Literature, University of Oregon (Spring 2025)</div>
+  <div class="hang bul">External Review Committee, University of California—Irvine School of the Humanities (Fall 2024).</div>
+  <div class="hang bul">Judge, Aldo and Jeanne Scaglione Prize for a Translation of a Literary Work, Modern Languages Association (2023-2024; 2008-2010; chair, 2009-2010; 2024-2025).</div>
+  <div class="hang bul">MLA Nominating Committee (2019-2022)</div>
+  <div class="hang bul">Chair, MLA Forum on “Literature and Philosophy” (2017).</div>
+  <div class="hang bul">MLA Committee on Honors and Awards (2014-2017).</div>
+  <div class="hang bul">ACLA 2014 @ NYU—organizer, Annual Convention of the American Comparative Literature Association, NYU.</div>
+  <div class="hang bul">“Actually/<i>Actuellement.</i>” An exhibit, within the “Temporary Center for Translation” at the New Museum (New York), about the <i>Dictionary of Untranslatables.</i> See the description online at <a href="http://www.newmuseum.org/blog/view/translation-is-impossible-let-s-do-it-lessons-on-the-paradox-of-translation">www.newmuseum.org/blog/view/translation-is-impossi…</a> .</div>
+  <div class="hang bul">"Literatura / Posthegemonía / Metapolítica"//“Literature / Posthegemony / Metapolitics”—co-organizer, Conference/Workshop, 16-19/6, 2014, Dpto. Historia Filosofía/ Grupo de Investigación Pensamiento Español y Latinoamericano, Univ. Complutense de Madrid.</div>
+  <div class="hang bul">Chair, External Review Committee, Department of Romance Studies, Cornell University.</div>
+  <div class="hang bul">MLA Divisional Committee, “Philosophy and Literature,” 2012-2017.</div>
+  <div class="hang bul">“Lucretius and Modernity,” an International Conference at New York University (October 2011). Organizer.</div>
+  <div class="hang bul">Talk-back: “Cervantes, <i>The Siege of Numantia.</i>” Red Bull Theatre, New York (March 2009).</div>
+  <div class="hang bul">Supervising Committee, The English Institute (2003-2007).</div>
+  <div class="hang bul">MLA Publications Committee (1999-2002).</div>
+  <div class="hang bul">Secretary, MLA Executive Committee, Division of Comparative Studies in Renaissance and Baroque Literature (2000-2003).</div>
+  <div class="hang bul">Faculty reviews for University of Oregon, University of Massachusetts—Boston, Columbia University, Indiana University, University of Michigan, University of Virginia, University of Southern California, Cornell University, Yale University, Brown University, George Mason University, The New School for Social Research, Princeton University, Harvard University, SUNY-Binghamton, SUNY-Buffalo, University of Iowa, Wesleyan University, University of Delaware, Smith College, University of Richmond, Va., Washington University in St. Louis, Occidental College, UCLA, University of Washington, Vanderbilt University, University of Illinois at Chicago.</div>
+  <div class="hang bul">Referee for <i>Political Theory; Síntesis; Cervantes; Philosophy and Rhetoric</i>; <i>Culture, Theory and Critique</i>; <i>Studies in Ethnicity and Nationalism</i>; <i>Postmodern Culture</i>; <i>Modern Language Quarterly</i>; <i>Shakespeare Quarterly</i>; <i>Renaissance Drama</i>; <i>Nepantla</i>; <i>Nature, Society, Thought: A Journal of Dialectical and Historical Materialism</i>; <i>Tulsa Studies in Women's Literature</i>; <i>Mosaic</i>; <i>Contemporary Literature</i>; <i>College Literature</i>; <i>JSCS</i>; Polity Press; University of Chicago Press, Stanford University Press, Fordham University Press, SUNY Press, Ashgate, University of Wisconsin Press, Cornell University Press, University of California Press, University of Delaware Press, Edinburgh University Press.</div>
+</section>
+
+<section id="university-service-uc-riverside">
+  <h2><span class="n">15</span>University Service — UC Riverside</h2>
+  <div class="hang bul">Elected to UCR Graduate Council (2025-)</div>
+  <div class="hang bul">Advisory Committee, University of California Humanities Research Institute</div>
+</section>
+
+<section id="university-service-nyu">
+  <h2><span class="n">16</span>University Service — NYU</h2>
+  <div class="hang bul">Third-year reviews for probationary faculty in Departments of English, and NYU-Abu Dhabi Humanities faculty</div>
+  <div class="hang bul">Middle States Re-Accreditation Steering Committee</div>
+  <div class="hang bul">NYU-Library Promotion and Tenure Committee</div>
+  <div class="hang bul">Dean’s Committee for a Major in International/Global Studies (FAS)</div>
+  <div class="hang bul">Committee to Review the CNRS/NYU UMI</div>
+  <div class="hang bul">Dean’s Committee to Review the Department of East Asian Studies at NYU</div>
+  <div class="hang bul">Dean’s Committee to Review the Department of German at NYU</div>
+  <div class="hang bul">Search Committee, Department of German (2011; 2012)</div>
+  <div class="hang bul">NYU-Abu Dhabi Literature Search Committee (2009-2013; chair, 2010-2011)</div>
+  <div class="hang bul">NYU-Shanghai Literature Search Committee, Chair (2012-2013)</div>
+  <div class="hang bul">Academic Advisory Committee, “Our Shared Mediterranean: An International Conference Organized by the Center for Dialogues (NYU), with the cooperation of the French Government, the Mayor of Marseille, and the Union for the Mediterranean”</div>
+  <div class="hang bul">Albert Gallatin Society Scholars Program Leader, 2012-2013</div>
+  <div class="hang bul">CAS Sophomore Scholars Program Leader, 2009-2010, 2011-2012 (Madrid)</div>
+  <div class="hang bul">CAS Honors Committee, 2009-2011</div>
+  <div class="hang bul">FCC-Steering Committee</div>
+  <div class="hang bul">2009-2011 GSAS Dean’s Dissertation Fellowship Committee</div>
+  <div class="hang bul"><i>Encounters/Rencontres:</i> CNRS/NYU Collaborative Research Group Steering Committee</div>
+</section>
+
+<section id="university-service-uwmadison">
+  <h2><span class="n">17</span>University Service — UW–Madison</h2>
+  <div class="hang bul">Humanities Divisional Committee, College of Letters and Sciences (L&amp;S) (2006-2008)</div>
+  <div class="hang bul">L&amp;S Ad-Hoc Committee on Graduate Student Support (2006)</div>
+  <div class="hang bul">Chair, Review Committee, Department of Hebrew and Semitic Studies</div>
+  <div class="hang bul">L&amp;S Graduate Research Committee (2003-2006)</div>
+  <div class="hang bul">Advisory Board, Center for the Humanities (2000-2003)</div>
+</section>
+
+<section id="research-groups-and-grants">
+  <h2><span class="n">18</span>Research Groups and Grants</h2>
+  <div class="hang bul">European Research Council Starting Grant: “The Spontaneity of Freedom.”</div>
+  <div class="hang bul">Member of the International Advisory Committee</div>
+  <div class="hang bul">1 July 2024-30 June 2029</div>
+  <div class="hang bul">Amount: $1,604,786</div>
+  <div class="hang bul">Political Concepts. Research/conference/publication consortium (Brown, Columbia, CUNY-Graduate Center, New School, NYU, University of California—Riverside)</div>
+  <div class="hang bul">Beca Ministerio de Ciencia e Innovación: Proyecto de investigación “Pensamiento Contemporáneo Posfundacional: Análisis teórico-crítico de las ontologías contemporáneas de la negatividad y la cuestión de la violencia del fundamento” (PID202-117069GB-100), 2021-2024. (PI: Laura Llevadot, Universitat de Barcelona)</div>
+  <div class="hang bul">Beca Ministerio de Ciencia e Innovación: Proyecto de investigación "La contemporaneidad clásica y su dislocación: de Weber a Foucault" (PID2020-113413RB-C31), 2021-2025 (PI: José Luis Villacañas Berlanga – Rodrigo Castro Orellana)</div>
+  <div class="hang bul">PoliCrits: Red de Pensamiento Crítico Iberoamericano​ ​Contemporáneo <a href="https://www.policrits.com/">www.policrits.com</a></div>
+  <div class="hang bul">SoCrit: Southern California Working Group on “Hispanism/Critical Thought”</div>
+  <div class="hang bul">Terra Critica: Interdisciplinary Network for the Critical Humanities (Utrecht/Hong Kong/London): <a href="http://terracritica.net/">terracritica.net</a></div>
+  <div class="hang bul">Theatre Without Borders, <a href="https://www.nyu.edu/projects/theaterwithoutborders/">www.nyu.edu/projects/theaterwithoutborders</a></div>
+  <div class="hang bul">Seminario Crítico Político Transnacional (Harvard University—Universidad Complutense de Madrid—UCRiverside—University of Southern California)</div>
+  <div class="hang bul">Encuentro Argentino-Chileno de Filosofía Política, Universidad de Buenos Aires/Universidad de Córdoba, UMCE (Chile), Universidad de Chile, Universidad Católica de Valparaíso</div>
+  <div class="hang bul">International Center for Critical Theory (NYU, PKU, University of Tokyo)</div>
+</section>
+
+<section id="teaching-interests">
+  <h2><span class="n">19</span>Teaching Interests</h2>
+  <div class="hang">Translation in theory and practice; theory of ideology; objects. The Materialist tradition, Lucretius-Malabou. Psychoanalytic and deconstructive criticism. Marx. Animal and animality studies. Contemporary Political Philosophy. Philosophical approaches to literature. Literary and critical theory. 20th century fiction, particularly post-1945 American and the contemporary Latin American novel. Early Modern Comparative Literature. Cervantes; Shakespeare. The visual culture of Early Modern Europe. Muslim Spain.</div>
+</section>
+
+<section id="languages">
+  <h2><span class="n">20</span>Languages</h2>
+  <div class="hang">Spanish (native); French (fluent); Italian (good reading, some speaking); German (reading); Latin.</div>
+</section>
+
+<section id="dissertations-directed-and-supervised">
+  <h2><span class="n">21</span>Dissertations Directed and Supervised</h2>
+  <div class="hang">I have separated the PhD theses by Department, and within departments by whether I Directed or co-directed (both marked with a D), or advised/served on the dissertation committee. Where I know the institution at which the dissertator is currently teaching, or where s/he is working if now in a non-teaching or non-academic career, I have noted it. Order—most recent first.</div>
+  <h3>Translation Studies</h3>
+  <div class="hang bul">Juan de Miquel Figueras, Universitat Pompeu Fabra (Barcelona) (In Process) D</div>
+  <h3>Comparative Literature</h3>
+  <div class="hang bul">Lupina Farhanà, UCR (In Process). D</div>
+  <div class="hang bul">Constanza Schaffner, “Romantic Anticapitalism, Aesthetic Realism, and Progressive Politics in the 60s: Bloch, Pasolini, Bresson.” NYU, 2024.</div>
+  <div class="hang bul">Charles Gelman, “The Extremist: Walter Benjamin and the Radical Critique of Society, 1912-1924.” NYU, 2019.</div>
+  <div class="hang bul">Daniel Howell, “Escritores públicos y papeles clandestinos: Labor, Literature, and Insurgency in Colonial Cuba.” NYU, 2018.</div>
+  <div class="hang bul">Siarhei Biareishyk, “Spinozan Mediations: The Limits of Materialist Thought in Novalis and His Contemporaries.” NYU, 2017. Senior Lecturer, Russian and East European Studies, University of Pennsylvania. D</div>
+  <div class="hang bul">Tara Mendola, “Manuscript Systems: Reading <i>Floire et Blancheflor</i> and <i>Aucassin et Nicolette</i> in Medieval Miscellany, 1200-1400." NYU, 2014. D</div>
+  <div class="hang bul">Katharina Piechocki, “Cartographic humanism: Defining Early Modern Europe, 1400--1550.” NYU, 2013. Assistant Professor of Comparative Literature, Harvard University.</div>
+  <div class="hang bul">Michiel Bot, “The Right to Offend.” NYU, 2013. Assistant Professor, Tilburg Law School.</div>
+  <div class="hang bul">Liang-Hua Yu, “Unoriginal Sin: Transborder Media Flow, Visual Consumption, and the Emergence of the Chinese Global Shoppers.” NYU, 2013. Assistant Professor, Department of Languages, Literatures and Cultures, Seton Hall University.</div>
+  <div class="hang bul">Magalí Armillas Tiseyra, “Dictates of Authority: Aesthetics with Politics in the Spanish American and African Dictator-Novel.” NYU, 2012. Associate Professor of Comparative Literature and Latin American Studies, Penn State.</div>
+  <div class="hang bul">Daniel Hoffman Schwartz, “Tradition, Transference, Translation: Literary and Political Readings in the Burkean Imagination.” NYU, 2012. Visiting Assistant Professor, Princeton University.</div>
+  <div class="hang bul">Chi Man Wong, “The Chinese Latinization Movement, 1917--1958: Language, History and Politics.” NYU, 2012. Assistant Professor, University of Otago (New Zealand)</div>
+  <div class="hang bul">Erica Weitzman, “Returns of Laughter: Comic Irony in Walser, Kafka, and Roth.” NYU, 2012. "Associate Professor of German, Northwestern University."</div>
+  <div class="hang bul">Pu Wang, “The Phenomenology of "Zeitgeist:" Guo Moruo and the Chinese Revolution.” NYU, 2012. Associate Professor of Chinese Literature and Culture, Brandeis University. Chair, Department of Comparative Literature.</div>
+  <div class="hang bul">Micaela Schweidson Kramer, “Brotherly Love: Gangs and Para-Political Formations in Latin American Literature.” NYU, 2012.</div>
+  <div class="hang bul">Jieun Chang, “National narrative, traumatic memory and testimony: Reading traces of the Cheju April Third Incident, South Korea, 1948.” NYU, 2009.</div>
+  <div class="hang bul">Ignacio Infante, “Poetics of transfer: Translation, cosmopolitanism and the intermedial in Twentieth-Century transatlantic poetry.” Rutgers 2009. Professor of Comparative Literature and Thought and Romance Languages and Literatures in Spanish, Chair of the Department of Romance Languages and Literatures and Co-Director of the WU Center for the Literary Arts. Washington University—St. Louis</div>
+  <div class="hang bul">Thomas B. Kuplic, “Poetics of revolution: Romantic imaginings of the political.” UW Madison, 2007. D</div>
+  <div class="hang bul">Mohammad Salama, “Reading the modernist event from the margins of history: The Denshawai incident, the trial of Djamila Bouhired and the question of Egyptian modernity.” UW Madison, 2005. Professor of Arabic and Comparative Literature and Associate Dean for Faculty Affairs, George Mason University. D</div>
+  <h3>Spanish</h3>
+  <div class="hang bul">Gonzalo Díaz Letelier, “La lengua del otro: Traducción, imperialidad occidental y cibernética.” UCRiverside, 2026. D</div>
+  <div class="hang bul">Óscar Valle, UCRiverside. D (In Process)</div>
+  <div class="hang bul">Elena Cardona, “Photopoetics of Migrant Memories: Archive, Body and Listening in Venezuelan Women Photographers (2016-2022).” UCRiverside, 2023. D (Assistant Teaching Professor of Spanish Language and Culture, Soka University)</div>
+  <div class="hang bul">Judit Palencia, “Facies Hippocratica: Transitional Justice, Amnesty, and Denial in Contemporary Spain.” UCRiverside, 2022. D (Assistant Professor of Spanish, California State University, Fullerton)</div>
+  <div class="hang bul">Camila Moreiras Vilarós, “Saturated Lines, Invisible Image: Registering Vision in Spain’s New Media.” NYU, 2017. D.</div>
+  <div class="hang bul">Rocío Pichon Rivière, “Wanton Encounters: Women Writing the Skin of Politics in Contemporary Latin America.” NYU, 2017. D. Assistant Professor, Department of Spanish and Portuguese, UCIrvine.</div>
+  <div class="hang bul">Amaury Sosa, “The Subject of Accountability: Delation and Dilation in Early Modernity.” NYU, 2017.</div>
+  <div class="hang bul">Vanessa Ceia, “Cuerpo Porro: The Semantics, Circulation and Consumption of Bodies in the (Audio)Visual Culture of the <i>Movida Madrileña.</i>” NYU, 2015.</div>
+  <div class="hang bul">Javier Rodríguez Fernández, “Poética de la evasión: La tragedia de la voz en <i>Poeta en Nueva York</i>, de Federico García Lorca.” NYU, 2015.</div>
+  <div class="hang bul">David Souto Alcalde, “Ideologías de lo ficcional entre la literatura moderna y la literatura pre-moderna: El Valor Radical de la Imitación.” NYU, 2015. Assistant Professor of Spanish, Trinity College. D.</div>
+  <div class="hang bul">Heather Cleary, “The Translator's Visibility: Scenes of translation in contemporary Latin American fiction.” Columbia, 2014. Assistant Professor, Sara Lawrence College.</div>
+  <div class="hang bul">Mar Gómez Glez, “<i>My secret for myself</i>: Teresa of Ávila’s uses of secrecy.” NYU, 2013.</div>
+  <div class="hang bul">Christopher Van Ginhoven, “The theurgic image: Ignatius of Loyola, Teresa of Avila, and the institutional praxis of the Counter-Reformation.” NYU, 2010.</div>
+  <div class="hang bul">Dale Shuger, “A Thousand and one Quijotes: Madness in life and literature in Early Modern Spain.” NYU, 2008. Associate Professor of Spanish, Tulane University.</div>
+  <div class="hang bul">John Beusterien, “The <i>libro verde</i>: Blood fictions from Early Modern Spain.” UWMadison, 1997. Professor of Spanish, Texas Tech University.</div>
+  <div class="hang bul">Georgina Dopico Black, “Perfect wives, other women: Signs of adultery and inquisition in Early Modern Spain.” Yale, 1995. Provost and Professor of Spanish, NYU. D</div>
+  <div class="hang bul">Maria Mercedes Carrión, “Casas, palacios y castillos: El diseño arquitectónico y literario como figuración autorial en la narrativa de Teresa de Jesus.” Yale, 1990. Professor of Spanish and Comparative Literature," Emory University.</div>
+  <h3>English</h3>
+  <div class="hang bul">Jovana Isevski, “The Politics and Culture of Predictive Processing.” UCRiverside (In Process.) D</div>
+  <div class="hang bul">Adrita Mukherjee, “The Opium Form: Black Writing, Colonial South Asia, and Shadow Economies of the Nineteenth-Century Opium Trade.” UCRiverside (In Process.)</div>
+  <div class="hang bul">Sarah Line. “Ancient Lament Transformed.” UCRiverside (In Process.)</div>
+  <div class="hang bul">Liza Blake, “Early Modern literary physics.” NYU, 2013. Associate Professor of English, University of Toronto. D</div>
+  <div class="hang bul">Katherine Vomero Santos, “Staging translation in Early Modern English drama.” NYU, 2013. Associate Professor of English, Trinity University.</div>
+  <div class="hang bul">Amy Johnson, “Artificial order: Ethical aestheticism in 20th-century literature and contemporary narrative.” UW Madison, 2010. Instructor, University of Louisiana. D</div>
+  <div class="hang bul">Jason Cohen, “Political power in Francis Bacon's systems of natural knowledge (1603--1623).” UW Madison, 2008. Associate Professor, Berea College. D</div>
+  <div class="hang bul">John Opel, “Transformations in the sublime.” UW Madison, 2008. Madison College. D</div>
+  <div class="hang bul">Jonathan Ewell, “Literary politics: British literature and public debate: 1760—1820.” UW Madison, 2008. Lecturer, San Diego State University.</div>
+  <div class="hang bul">Matthias Rudolf, “The poetics of discovery: Materiality, aesthetics and history in British literature, 1798—1869.” UW Madison, 2007. D</div>
+  <div class="hang bul">Janine Tobeck, “Altered States: Ethical Ineconomies in Post-War American Fiction.” UW Madison, 2007. Associate Professor, University of Wisconsin—Whitewater. D</div>
+  <div class="hang bul">Michael LeMahieu, “Making reference: American fiction between positivism and postmodernism.” UW Madison, 2005. Associate Dean for Undergraduate and Graduate Studies and Professor of English, Clemson University. D</div>
+  <div class="hang bul">Matthew Stratton, “Praxis makes perfect: The politics of irony in Twentieth-Century American fiction.” UW Madison, 2005. Associate Professor of English, UCDavis. D</div>
+  <div class="hang bul">Gretchen Michlitsch, “Representations of Breastfeeding in Late Twentieth-Century American Literature: Lactation in <i>Beloved, Dessa Rose, Like Water for Chocolate, The Antelope Wife,</i> and <i>Brown Girl in the Ring</i>.” UW Madison, 2005. Associate Professor of English, Winona State University.</div>
+  <div class="hang bul">Elizabeth J. Rivlin, “Service, imitation, and social identity in Renaissance drama and prose fiction.” UW Madison 2004. Associate Professor of English, Clemson.</div>
+  <div class="hang bul">Travis Koplow, “Representing the people in early national America: The flag, the constitution, and the fiction.” UW Madison, 2004.</div>
+  <div class="hang bul">Mitchum Huehls, “Meaningful forms: Time and knowledge in contemporary American literature.” UW Madison, 2004. Associate Adjunct Professor of English, UCLA. D</div>
+  <div class="hang bul">Adam Kitzes, “’This river leads to Saturn’: The paradoxes of melancholy and political states in Early Modern England.” UW Madison, 2003. Associate Professor of English, University of North Dakota.</div>
+  <div class="hang bul">Jody Cardinal, "’Can you decline history’: Gender and Gertrude Stein's experimental engagements with history, 1927—1940.” UW Madison, 2003. SUNY-Old Westbury, Director, Writing Center.</div>
+  <div class="hang bul">Robert Darcy, “Misanthropoetics: Social flight and literary form in Early Modern England.” UW Madison, 2003. Professor of English, University of Nebraska—Omaha.</div>
+  <div class="hang bul">Thomas Crofts, “Fifteenth-century Malory: The social reading of romance in late Medieval England.” UW Madison, 2003. Professor of English, East Tennessee State University.</div>
+  <div class="hang bul">James Neighbors, “’All necks are on the line’: Representing history in Nineteenth- and Twentieth-Century American literature.” UW Madison, 2002. Professor of English, Wofford College. D</div>
+  <div class="hang bul">Warren Oberman, “Existentialism and postmodernism: Toward a postmodern humanism.” UW Madison, 2001.</div>
+  <div class="hang bul">Rebecca Lemon, “Trying treason: Monarchy, law and rebellion in Shakespeare's England.” UW Madison, 2000. Divisional Dean for the Humanities and Professor of English, Comparative Literature, and History, University of Southern California.</div>
+  <div class="hang bul">Keiko Nitta, “Toward an American literary history of new national narratives: The significance of the anti-quest romance.” UW Madison, 1999. Professor, Rikkyo University.</div>
+  <div class="hang bul">Lisa Yaszek, “The self wired: Technology and subjectivity in contemporary narrative.” UW Madison, 1999. Professor and Associate Chair, School of Literature, Media, and Communication, Georgia Tech</div>
+  <div class="hang bul">Katherine Adams, “Publicizing privacy: The subject of citizenship in American life writing, 1840--1870.” UW Madison, 1999. Associate Professor of English and Martha McCarty Kimmerling Chair in Women's Literature, Tulane University.</div>
+  <div class="hang bul">William Kuskin, “William Caxton and the English canon: Print production and ideological transformation in the late Fifteenth century.” UW Madison, 1997. Professor and Associate Vice Provost for Education Innovation, University of Colorado—Boulder</div>
+  <div class="hang bul">Rolf Samuels, “Reflexive sex: Sexual representation and pornography in contemporary American metafiction.” UW Madison, 1997. Associate Professor, Viterbo University.</div>
+  <div class="hang bul">Nicola Pitchford, “Redefining postmodernism: Contemporary feminist fiction and persistent myths of modernism.” UW Madison, 1994. Dean, School of Arts, Humanities, and Social Sciences, Dominican University of California.</div>
+  <h3>French</h3>
+  <div class="hang bul">Kevin McCann, “After Nietzsche: 'The Innocence of Becoming' in André Gide, Gilles Deleuze and Michel Foucault.” NYU, 2014.</div>
+  <h3>German</h3>
+  <div class="hang bul">Barbara Natalie Nagel, “Der Skandal des Literalen: Barocke Literalisierungen bei Gryphius, Kleist, Büchner.” NYU, 2012. Associate Professor of German, Princeton University.</div>
+  <h3>Middle Eastern and Islamic Studies</h3>
+  <div class="hang bul">Jeannie Miller, “More than the sum of its parts: Animal categories and accretive logic in Volume One of Al-jahiz's <i>Kitab al-Hayawan</i>". NYU, 2013. Associate Professor, Department of Near and Middle Eastern Civilizations, University of Toronto.</div>
+  <h3>Philosophy</h3>
+  <div class="hang bul">Paula Sánchez Mayor, Universidad Complutense de Madrid, Departamento de Filosofía. (In Process)</div>
+  <div class="hang bul">Debora Oliveira Ramos, “Décoloniser le temps pour réordonner la mémoire et le futur noir de la Diaspora.” Departamento de Filosofia, Universidade Federal do Rio de Janeiro. D (In Process)</div>
+  <div class="hang bul">Miguel Vásquez, “El concepto de ciencia política en la temprana filosofía moderna. Los casos de Maquiavelo, Hobbes y Spinoza.” Universidad Complutense de Madrid, Departamento de Filosofía, 2019. Associate Professor of Philosophy, Universidad Complutense de Madrid.</div>
+  <div class="hang bul">Luis Villacañas, “Giro copernicano y ciencias sociales.” Universidad de Murcia, 2009. Associate Professor of Philosophy, Universitat de València.</div>
+</section>
+
+<p class="backlink"><a href="index.html">&larr; Back to jacqueslezra.github.io</a></p>
+
+</main>
+
+<footer>
+  © 2026 Jacques Lezra · University of California, Riverside
+</footer>
+
+</body>
+</html>
